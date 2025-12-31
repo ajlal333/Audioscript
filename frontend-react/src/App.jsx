@@ -2,14 +2,14 @@ import React, { useState } from 'react';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import LoginForm from './components/Auth/LoginForm';
 import RegisterForm from './components/Auth/RegisterForm';
-import Dashboard from './components/Dashboard/Dashboard';
+import ChatInterface from './components/Chatbot/ChatInterface';
 
 function AppContent() {
     const { token } = useAuth();
     const [showLogin, setShowLogin] = useState(true);
 
     if (token) {
-        return <Dashboard />;
+        return <ChatInterface />;
     }
 
     return (

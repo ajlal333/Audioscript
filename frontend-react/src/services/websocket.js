@@ -81,4 +81,34 @@ class WebSocketService {
     }
 }
 
-export default new WebSocketService();
+const wsService = new WebSocketService();
+
+// Helper functions for chatbot interface
+export const connectWebSocket = (onUpdate) => {
+    wsService.connect();
+
+    // Listen for both progress updates and completion
+    wsService.onProgress((data) => {
+        onUpdate(data);
+    });
+
+    wsService.onComplete((data) => {
+        onUpdate({ ...data, status: 'completed' });
+    });
+
+    return wsService;
+};
+
+export const disconnectWebSocket = () => {
+    wsService.disconnect();
+};
+
+export const subscribeToJob = (jobId) => {
+    wsService.subscribeToJob(jobId);
+};
+
+export const unsubscribeFromJob = (jobId) => {
+    wsService.unsubscribeFromJob(jobId);
+};
+
+export default wsService;
