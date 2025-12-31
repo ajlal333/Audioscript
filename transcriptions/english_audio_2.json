@@ -1,0 +1,3978 @@
+{
+  "metadata": {
+    "diarization": {
+      "total_segments": 360,
+      "total_duration": "2365.183",
+      "unique_speakers": 2
+    },
+    "transcription": {
+      "total_segments_transcribed": 358,
+      "total_words": 7194,
+      "segments_with_text": 358
+    }
+  },
+  "segments": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:0.031",
+      "end_time": "00:00:8.317",
+      "duration": "8.286",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "WONDERY PLUS subscribers can binge entire seasons of British scandal early AND ad-free. Join WONDERY Plus in the Wondery app or ON Apple Podcasts."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:14.577",
+      "end_time": "00:00:15.286",
+      "duration": "0.709",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Hello, Matthew."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:15.370",
+      "end_time": "00:00:15.944",
+      "duration": "0.574",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Miss Levine."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:15.944",
+      "end_time": "00:00:20.635",
+      "duration": "4.691",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GUESS who IS back in the old narration seat? I guess a reward for good behaviour."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:20.939",
+      "end_time": "00:00:25.782",
+      "duration": "4.843",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "YES, I can see you're in the big chair, but it's NOT for good behaviour, is it? We just alternate a series each."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:25.782",
+      "end_time": "00:00:38.506",
+      "duration": "12.724",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ALL right, DON'T go into the like nitty gritty, you don't air our dirty laundry. I HAVE A BIG question for you, as always at the beginning of a new series. How do you think Britain's BIGGEST newspaper got SO MANY exclusives at the beginning of the 21st century?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:38.692",
+      "end_time": "00:00:51.331",
+      "duration": "12.639",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Oh, WELL, of COURSE, it was good old-fashioned proper journalism, COMBING through lengthy details of court proceedings, TALKING to witnesses, SPENDING THE hard yards, being a proper, diligent journalist."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:00:53.272",
+      "end_time": "00:00:57.423",
+      "duration": "4.151",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Good one. No. Actually, BY calling SOMEONE'S mobile phone and hoping they don't answer."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:00:57.592",
+      "end_time": "00:00:58.739",
+      "duration": "1.148",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "It feels quite retro."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:00:58.773",
+      "end_time": "00:01:1.051",
+      "duration": "2.278",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah, it really is. Well, let's CAST our minds back."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 11,
+      "start_time": "00:01:3.548",
+      "end_time": "00:01:7.480",
+      "duration": "3.932",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's 6am, 8th of August 2006, Cheam, South London."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 12,
+      "start_time": "00:01:8.290",
+      "end_time": "00:01:16.897",
+      "duration": "8.606",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN MULCAIR wakes with a start. A MOMENT ago, the 34-year-old was sleeping soundly, but NOW HE'S completely ALERT to a noise coming from outside."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 13,
+      "start_time": "00:01:17.639",
+      "end_time": "00:01:22.145",
+      "duration": "4.506",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's the STEADILY GROWING roar of a helicopter so close it could almost be in the house."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 14,
+      "start_time": "00:01:22.364",
+      "end_time": "00:01:23.393",
+      "duration": "1.029",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "NEVER a good sign."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 15,
+      "start_time": "00:01:23.393",
+      "end_time": "00:01:24.001",
+      "duration": "0.607",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Never."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 16,
+      "start_time": "00:01:25.267",
+      "end_time": "00:01:33.653",
+      "duration": "8.387",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THEN THERE'S A THUDDING AT THE door, his front door. GLENN JUMPS OUT of bed and wrestles into his robe. He GLANCES AT HIS wife, Alison, as she stirs."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 17,
+      "start_time": "00:01:34.463",
+      "end_time": "00:01:43.947",
+      "duration": "9.484",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HE DOESN'T WANT HER waking up, at LEAST not until he's answered the door. Too late. She OPENS HER eyes AND looks at the bedside clock, grimacing. What THE HELL IS THAT?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 18,
+      "start_time": "00:01:44.504",
+      "end_time": "00:01:53.937",
+      "duration": "9.433",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GO BACK TO sleep. I'LL deal with it. GLENN RACES out of THE room and down the stairs. He KNOWS THAT THE POLICE DON'T wait long before breaking doors down. He AT LEAST wants to spare his family that."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 19,
+      "start_time": "00:01:54.781",
+      "end_time": "00:01:56.063",
+      "duration": "1.282",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN PULLS the door open."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 20,
+      "start_time": "00:01:56.890",
+      "end_time": "00:01:59.827",
+      "duration": "2.936",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLEN Mulcair, we have a warrant to search these premises."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 21,
+      "start_time": "00:02:1.430",
+      "end_time": "00:02:6.205",
+      "duration": "4.776",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WITHIN moments, THE house is swarming with police. SOME uniformed, some plain clothed."
+      },
+      "emotion": "fear"
+    },
+    {
+      "segment_id": 22,
+      "start_time": "00:02:7.032",
+      "end_time": "00:02:18.153",
+      "duration": "11.121",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "BY NOW THE children are awake and watching from the top of the stairs. ALISON TRIES to reassure them, ONE eye on Glenn, the OTHER on the police, utterly confused. The OFFICER WITH Glenn carries on talking."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 23,
+      "start_time": "00:02:18.676",
+      "end_time": "00:02:24.683",
+      "duration": "6.007",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLEN MULCAIR, I'm arresting you under the Regulation of Investigatory Powers Act of 2000. You do NOT have to SAY anything."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 24,
+      "start_time": "00:02:25.240",
+      "end_time": "00:02:34.690",
+      "duration": "9.450",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The NEXT FEW moments flash by in a blur for Glenn, his RIGHTS being read, officers filling every room, ALISON PLEADING for an explanation. But GLENN FEELS strangely relieved."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 25,
+      "start_time": "00:02:35.197",
+      "end_time": "00:02:45.136",
+      "duration": "9.939",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "For the FIRST TIME IN months, the dark clouds lift and his head clears. The stress, the drinking, the PANIC attacks. Maybe THAT will ALL end now."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 26,
+      "start_time": "00:02:46.148",
+      "end_time": "00:02:58.282",
+      "duration": "12.133",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ALISON'S repeated questions pull GLENN BACK to the moment. Another officer is filling her in. WERE YOU AWARE your husband's been intercepting the royal family's voicemail messages? What? Glenn's heart sinks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 27,
+      "start_time": "00:02:55.632",
+      "end_time": "00:02:55.953",
+      "duration": "0.321",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "What?"
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 28,
+      "start_time": "00:02:58.822",
+      "end_time": "00:03:6.972",
+      "duration": "8.151",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "This could get bad. Prison bad. And WHAT ABOUT his family? The MORTGAGE ON this house is massive. ONE INCOME won't BEGIN to cover it."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 29,
+      "start_time": "00:03:7.715",
+      "end_time": "00:03:9.470",
+      "duration": "1.755",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SUDDENLY, GLENN knows what he has to do."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 30,
+      "start_time": "00:03:10.212",
+      "end_time": "00:03:11.680",
+      "duration": "1.468",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "He TURNS to the arresting officer."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 31,
+      "start_time": "00:03:12.592",
+      "end_time": "00:03:13.942",
+      "duration": "1.350",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "MY OFFICE is down here."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 32,
+      "start_time": "00:03:14.887",
+      "end_time": "00:03:15.916",
+      "duration": "1.029",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "That's where you need to look."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 33,
+      "start_time": "00:03:16.422",
+      "end_time": "00:03:17.789",
+      "duration": "1.367",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN leads him inside."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 34,
+      "start_time": "00:03:18.481",
+      "end_time": "00:03:21.518",
+      "duration": "3.037",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The OFFICERS EYES widen as they take in the site before them."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 35,
+      "start_time": "00:03:22.143",
+      "end_time": "00:03:33.888",
+      "duration": "11.745",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Whiteboards with LISTS of PIN numbers, SECURITY CODES and bank details, STACKS of documents and CD-ROMs, NAMES scrawled over everything, SOME familiar, some THAT MAKE sense only to Glenn."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 36,
+      "start_time": "00:03:35.812",
+      "end_time": "00:03:42.730",
+      "duration": "6.919",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "It SOUNDS LIKE ONE OF THOSE ROOMS, you know, IN a COMEDY sketch when someone's had a breakdown and THEY have bits of string connecting everything on a whiteboard."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 37,
+      "start_time": "00:03:42.730",
+      "end_time": "00:03:56.332",
+      "duration": "13.601",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's VERY THAT episode of Homeland, isn't it? It's LIKE a beautiful mind. They've ALWAYS GOT A lovely BARE wall and lots of POST-its and they've ALWAYS like cut OUT lots of things from the newspaper and stuff, haven't they? Yes. It's incredible that he actually did that. CD-ROMS though. Old school."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 38,
+      "start_time": "00:03:52.282",
+      "end_time": "00:03:52.822",
+      "duration": "0.540",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "haven't THEY?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 39,
+      "start_time": "00:03:57.547",
+      "end_time": "00:04:6.305",
+      "duration": "8.758",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHAT THE POLICE officer doesn't realise yet is WHAT THEY'RE LOOKING at is ENOUGH NOT ONLY TO INCRIMINATE Glenn, but every boss he's had at BRITAIN'S best-selling newspaper."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 40,
+      "start_time": "00:04:7.081",
+      "end_time": "00:04:9.393",
+      "duration": "2.312",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S ENOUGH to SPARK HUNDREDS of lawsuits."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 41,
+      "start_time": "00:04:9.899",
+      "end_time": "00:04:12.852",
+      "duration": "2.953",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "AND it's GOING TO SHAKE the BRITISH ESTABLISHMENT to its core."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 42,
+      "start_time": "00:04:19.805",
+      "end_time": "00:04:23.129",
+      "duration": "3.324",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Hey guys, YOU KNOW HOW WE ARE YOUR favorite podcast."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 43,
+      "start_time": "00:04:23.129",
+      "end_time": "00:04:27.685",
+      "duration": "4.556",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "how we've GOT you through hours and hours of gym sessions, kitchen cleans and boring commutes."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 44,
+      "start_time": "00:04:27.820",
+      "end_time": "00:04:36.663",
+      "duration": "8.843",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Well, NOW we're calling in the favour. WE NEED your help. THE LISTENER'S CHOICE Vote at the British Podcast Awards is NOW open. And frankly, we WANT to win a gong."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 45,
+      "start_time": "00:04:36.848",
+      "end_time": "00:04:43.042",
+      "duration": "6.193",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "WE'D LOVE YOU to vote for us. Just go to BritishPodcastAwards.com slash voting and type in British Scandal."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 46,
+      "start_time": "00:04:43.042",
+      "end_time": "00:04:49.606",
+      "duration": "6.564",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "YEP, that's britishpodcastawards.com forward slash voting. Put the dumbbells down AND do it now. Thank YOU."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 47,
+      "start_time": "00:04:50.078",
+      "end_time": "00:05:8.523",
+      "duration": "18.444",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "DISCOVER, rate, and never MISS A beat with the FREE IMDb app. Curate your watch list, get PERSONALIZED notifications, and FIND YOUR NEXT must-watch show OR movie. Whether you're catching up on a series solo or planning a FAMILY MOVIE night, IMDB is your ultimate entertainment companion. DOWNLOAD THE APP NOW and FIND YOUR next favorite."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 48,
+      "start_time": "00:05:12.286",
+      "end_time": "00:05:14.328",
+      "duration": "2.042",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "From Wondery, I'M Alice Levine."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 49,
+      "start_time": "00:05:14.513",
+      "end_time": "00:05:15.442",
+      "duration": "0.928",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "And I'm Matt Ford."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 50,
+      "start_time": "00:05:15.475",
+      "end_time": "00:05:17.230",
+      "duration": "1.755",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And this is British Scandal."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 51,
+      "start_time": "00:05:20.588",
+      "end_time": "00:05:24.959",
+      "duration": "4.371",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The SHOW WHERE we BRING YOU THE murkiest stories that EVER happened on these odd LITTLE isles."
+      },
+      "emotion": "fear"
+    },
+    {
+      "segment_id": 52,
+      "start_time": "00:05:24.993",
+      "end_time": "00:05:31.405",
+      "duration": "6.413",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "BRITISH scandals come in many shapes and sizes. Some ARE about MONEY, some are about sex. They're all about power."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 53,
+      "start_time": "00:05:31.591",
+      "end_time": "00:05:37.447",
+      "duration": "5.856",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "But WHEN we look AT SCANDALS a bit closer, they turn OUT to be STRANGER, WILDER, JUST PLAIN WEIRDER than we remember."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 54,
+      "start_time": "00:05:37.514",
+      "end_time": "00:05:40.822",
+      "duration": "3.308",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "So WE'RE JOURNEYING BACK to ask WHO'S to blame for what happened."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 55,
+      "start_time": "00:05:41.058",
+      "end_time": "00:05:44.382",
+      "duration": "3.324",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "AND WHEN THE DUST settled, did anything REALLY change?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 56,
+      "start_time": "00:05:54.035",
+      "end_time": "00:06:2.759",
+      "duration": "8.724",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WE LIKE to TALK ABOUT powerful people on British scandal, especially when THEY get into trouble. SO, Matt, ON A SCALE OF ONE to ten, HOW powerful is Rupert Murdoch?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 57,
+      "start_time": "00:06:2.759",
+      "end_time": "00:06:15.550",
+      "duration": "12.791",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Oh, WAY more than 10. I mean, he OWNS so MUCH of the media and THAT brings with it massive political influence. POLITICIANS are genuinely frightened of him and he owned The SUN, The News of the World, The Times and The SUNDAY Times."
+      },
+      "emotion": "fear"
+    },
+    {
+      "segment_id": 58,
+      "start_time": "00:06:15.635",
+      "end_time": "00:06:21.203",
+      "duration": "5.569",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Okay, so in summary, PRETTY DAMN powerful. And I guess the news of the world, THAT was the jewel in the crown."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 59,
+      "start_time": "00:06:21.355",
+      "end_time": "00:06:37.167",
+      "duration": "15.812",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Yeah, Britain's MOST popular tabloid and its front page was something that celebrities would fear. It had the biggest gossip about the biggest stars. The ROYALS, the Beckhams, the SPICE Girls, KATE Moss, other people in THE 90S. I DON'T think I READ IT after that."
+      },
+      "emotion": "fear"
+    },
+    {
+      "segment_id": 60,
+      "start_time": "00:06:34.838",
+      "end_time": "00:06:35.277",
+      "duration": "0.439",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Jesus."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 61,
+      "start_time": "00:06:37.302",
+      "end_time": "00:06:57.367",
+      "duration": "20.064",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And IT'S IMPORTANT TO SAY it WASN'T JUST Murdoch. The EDITORS of the newspaper had HUGE power. It HELD MASSIVE sway over people in the public eye, which is WHY this story is SO exciting to us, SO juicy, because WHILE it was REPORTING on other people's scandals, it was hiding a whopping great scandal of its own. This IS EPISODE one, The Dark Arts."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 62,
+      "start_time": "00:06:59.189",
+      "end_time": "00:07:1.940",
+      "duration": "2.751",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Our STORY begins with two young, ambitious journalists."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 63,
+      "start_time": "00:07:1.940",
+      "end_time": "00:07:2.699",
+      "duration": "0.759",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Alice and Matt"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 64,
+      "start_time": "00:07:2.699",
+      "end_time": "00:07:8.740",
+      "duration": "6.041",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ONE young, one middle-aged, ambitious journalist. Whoa! It's NOVEMBER 1988 in London."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 65,
+      "start_time": "00:07:5.635",
+      "end_time": "00:07:6.226",
+      "duration": "0.591",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Whoa."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 66,
+      "start_time": "00:07:9.297",
+      "end_time": "00:07:13.347",
+      "duration": "4.050",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA Brooks waits in THE reception of an unremarkable office building."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 67,
+      "start_time": "00:07:13.955",
+      "end_time": "00:07:26.054",
+      "duration": "12.099",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She CHECKS HER REFLECTION in her hand mirror, pushes HER unruly RED ringlets out of her face. Then SHE DABS HER carefully applied red lipstick. Snapping THE MIRROR shut, Rebecca dusts DOWN the arms of her sharply cut tailored jacket."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 68,
+      "start_time": "00:07:26.611",
+      "end_time": "00:07:29.581",
+      "duration": "2.970",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She HOPES IT MAKES HER appearance more mature than her 20 years."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 69,
+      "start_time": "00:07:30.104",
+      "end_time": "00:07:34.323",
+      "duration": "4.219",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA HATES looking her age. Her YOUTH MAKES people take her less seriously."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 70,
+      "start_time": "00:07:34.998",
+      "end_time": "00:07:38.947",
+      "duration": "3.949",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SHE'S TRAVELLED TOO FAR today to fall at the last hurdle due to her inexperience."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 71,
+      "start_time": "00:07:39.723",
+      "end_time": "00:07:45.342",
+      "duration": "5.619",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA LOOKS enviously at the staff buzzing around the newsroom just beyond the reception desk. That's where she wants to be."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 72,
+      "start_time": "00:07:46.203",
+      "end_time": "00:08:5.170",
+      "duration": "18.967",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ONLY A FEW WEEKS ago, REBECCA WAS studying French at the Sorbonne University in Paris. Her MUM AND DAD had split up and she WAS keen to get away from the drama. But PARIS hadn't captured her heart. So WHEN SHE HEARD A NEW national newspaper, THE Post, was launching in her hometown of Warrington, she returned TO THE UK with a different plan."
+      },
+      "emotion": "sadness"
+    },
+    {
+      "segment_id": 73,
+      "start_time": "00:08:5.896",
+      "end_time": "00:08:10.064",
+      "duration": "4.168",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "AM I the only PERSON who doesn't remember a national newspaper called The Post?"
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 74,
+      "start_time": "00:08:10.064",
+      "end_time": "00:08:13.473",
+      "duration": "3.409",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT sounds like ONE YOU'D make up for a Hollywood film about England."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 75,
+      "start_time": "00:08:13.473",
+      "end_time": "00:08:17.658",
+      "duration": "4.185",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Goddammit, I want those PICTURES of Spider-Man in Warrington, England."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 76,
+      "start_time": "00:08:14.350",
+      "end_time": "00:08:14.654",
+      "duration": "0.304",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "those pictures."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 77,
+      "start_time": "00:08:19.717",
+      "end_time": "00:08:27.023",
+      "duration": "7.307",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I'M NOT surprised you've forgotten. IT NEVER made much of an impression on the British public either. LASTING ONLY five weeks before folding."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 78,
+      "start_time": "00:08:28.357",
+      "end_time": "00:08:35.242",
+      "duration": "6.885",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SO ON HER RETURN FROM Paris, REBECCA WENT to see The Post's feature editor, GRAHAM Ball, AND offered HER services as his secretary."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 79,
+      "start_time": "00:08:35.866",
+      "end_time": "00:08:47.560",
+      "duration": "11.694",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SORRY, LOVE. I'm MOVING TO THE LONDON office next week. Rebecca had a choice. SHE could STAY IN Warrington, GET some temp work, spend her days applying for jobs she may never get. Or she could TAKE matters into her own hands."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 80,
+      "start_time": "00:08:48.404",
+      "end_time": "00:08:52.825",
+      "duration": "4.421",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHICH is why, ONE WEEK later, she's here, waiting FOR Ball to turn up for work."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 81,
+      "start_time": "00:08:53.332",
+      "end_time": "00:09:4.317",
+      "duration": "10.986",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "EVENTUALLY HE COMES through the revolving door. She SPRINGS TO HER feet and ambushes him. REMEMBER me? Uh, yeah, Rebecca, right? You wanted a job. STILL do. Wall is perplexed."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 82,
+      "start_time": "00:09:5.498",
+      "end_time": "00:09:7.777",
+      "duration": "2.278",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "This is MY first day, I haven't even found my desk yet."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 83,
+      "start_time": "00:09:8.384",
+      "end_time": "00:09:19.083",
+      "duration": "10.699",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I'LL find you a desk, then I'LL TYPE up your stories, GET your coffee, PICK UP your dry cleaning. You NEED AN assistant. Come on, WHAT DO YOU say? Ball can't help but laugh. He's BEEN well AND truly Rebecca'd."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 84,
+      "start_time": "00:09:19.792",
+      "end_time": "00:09:20.618",
+      "duration": "0.827",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "NOT A verb."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 85,
+      "start_time": "00:09:22.390",
+      "end_time": "00:09:23.521",
+      "duration": "1.131",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ALL right, why not?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 86,
+      "start_time": "00:09:24.449",
+      "end_time": "00:09:33.410",
+      "duration": "8.961",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA INWARDLY punches the AIR in triumph. Getting A BREAK in journalism is all about getting a FOOT in the front door. Now that she has, she's going to push it wide open."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 87,
+      "start_time": "00:09:35.165",
+      "end_time": "00:09:36.937",
+      "duration": "1.772",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "WHAT could possibly go wrong?"
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 88,
+      "start_time": "00:09:38.388",
+      "end_time": "00:09:43.535",
+      "duration": "5.147",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's six YEARS later, FEBRUARY 1994. STRINGFELLOWS nightclub, London."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 89,
+      "start_time": "00:09:43.670",
+      "end_time": "00:09:44.260",
+      "duration": "0.591",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Here we go."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 90,
+      "start_time": "00:09:44.260",
+      "end_time": "00:09:44.513",
+      "duration": "0.253",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oi, oi."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 91,
+      "start_time": "00:09:45.020",
+      "end_time": "00:09:46.471",
+      "duration": "1.451",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "We love this, don't we, Matt? We LOVE THE Stroke Club."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 92,
+      "start_time": "00:09:47.315",
+      "end_time": "00:09:48.783",
+      "duration": "1.468",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "We GO there ALL THE time after work."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 93,
+      "start_time": "00:09:49.694",
+      "end_time": "00:10:10.248",
+      "duration": "20.554",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "A BEAUTIFUL waitress brings ANOTHER BOTTLE of Bollinger to a table OF rowdy reporters. Andy Coulson sits IN THE middle, still BOYISH at 24 with short DARK hair and a cheeky grin. He GRABS the bottle and POURS THE CHAMPAGNE directly into his mouth. The CLASSY WAY to do it. FOAM DRIBBLES down his chin. The OTHERS ROAR their approval."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 94,
+      "start_time": "00:10:11.395",
+      "end_time": "00:10:17.858",
+      "duration": "6.463",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY'S JUST been made editor of the Sun's showbiz column, Bazaar. No ONE'S GOING TO begrudge him this moment of excess."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 95,
+      "start_time": "00:10:18.365",
+      "end_time": "00:10:25.452",
+      "duration": "7.087",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Andy's COME A LONG WAY since his Essex council estate upbringing. At 18, he got an apprenticeship at the Basildon Echo as a cub reporter."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 96,
+      "start_time": "00:10:26.144",
+      "end_time": "00:10:39.610",
+      "duration": "13.466",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HE'S WORKED HIS BOLLOCKS off over the past six years and played just as hard. His BEST MATE on THE newspaper, Sean Hoare, will testify to that. Their NIGHTS out are legendary. All BIRDS, boos, and AS they SAY at the sun, bonks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 97,
+      "start_time": "00:10:40.353",
+      "end_time": "00:10:42.091",
+      "duration": "1.738",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "OH my god."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 98,
+      "start_time": "00:10:42.732",
+      "end_time": "00:10:42.749",
+      "duration": "0.017",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oh."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 99,
+      "start_time": "00:10:42.749",
+      "end_time": "00:10:46.917",
+      "duration": "4.168",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "BONKS. HOW WAS YOUR NIGHT OUT LAST night? Oh, yeah, you know, birds, booze and bonks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 100,
+      "start_time": "00:10:46.917",
+      "end_time": "00:10:48.824",
+      "duration": "1.907",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Wall-to-wall bonks, I guess."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 101,
+      "start_time": "00:10:49.567",
+      "end_time": "00:10:58.240",
+      "duration": "8.674",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The SUN Cashier even GIVES the showbiz team \u00a3300 cash every Friday. Cocaine money, so they can start THE weekend at full throttle. That's just incredible."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 102,
+      "start_time": "00:10:58.730",
+      "end_time": "00:11:5.108",
+      "duration": "6.379",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I MEAN, we HAVE A SIMILAR set-up here at British Scandal, but INSTEAD of cocaine, it's tea, and instead of 300 quid, we have to pay for it ourselves. LAUGHTER"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 103,
+      "start_time": "00:11:0.653",
+      "end_time": "00:11:0.991",
+      "duration": "0.338",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "of it."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 104,
+      "start_time": "00:11:5.243",
+      "end_time": "00:11:8.635",
+      "duration": "3.392",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah, BUT I still feel like the PERKS are fantastic."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 105,
+      "start_time": "00:11:8.635",
+      "end_time": "00:11:16.533",
+      "duration": "7.898",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "WHAT AN INCREDIBLE job. Okay, so that's your pension sorted and your holiday leave. Oh, you get 300 cash for cocaine at weekends. Yeah, ALL right."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 106,
+      "start_time": "00:11:16.533",
+      "end_time": "00:11:20.093",
+      "duration": "3.561",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And obviously it's a BIRTHDAY in the office, so I'll bring the E's in."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 107,
+      "start_time": "00:11:20.093",
+      "end_time": "00:11:23.232",
+      "duration": "3.139",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I've JUST RUN IT past my union rep. WHERE DO WE STAND on coke money?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 108,
+      "start_time": "00:11:23.401",
+      "end_time": "00:11:25.358",
+      "duration": "1.958",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Absolutely mad."
+      },
+      "emotion": "anger"
+    },
+    {
+      "segment_id": 109,
+      "start_time": "00:11:26.084",
+      "end_time": "00:11:26.405",
+      "duration": "0.321",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 110,
+      "start_time": "00:11:27.046",
+      "end_time": "00:11:35.028",
+      "duration": "7.982",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "BACK IN Stringfellows, Sean slumps down BESIDE him. He slaps A WRAP OF COKE on THE table, then grabs the bottle off Andy and takes A big swig."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 111,
+      "start_time": "00:11:35.618",
+      "end_time": "00:11:50.030",
+      "duration": "14.411",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY smiles and shakes his head. If ANYONE'S EMBRACED THE showbiz DESK lifestyle, it's Sean. Befriending the LIKES of OASIS' Gallagher BROTHERS and starting every day with WHAT he CALLS a rockstar's breakfast. A Jack Daniels and a line of coke."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 112,
+      "start_time": "00:11:50.030",
+      "end_time": "00:11:52.088",
+      "duration": "2.059",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I think I'll just have my tea and yoghurt, thanks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 113,
+      "start_time": "00:11:52.173",
+      "end_time": "00:11:55.042",
+      "duration": "2.869",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "YOU'RE like, can I be FRIENDS with THE Gallaghers and not have that breakfast?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 114,
+      "start_time": "00:11:55.244",
+      "end_time": "00:11:58.332",
+      "duration": "3.088",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "LET ME FIX you a lovely breakfast. HOW do YOU LIKE your COKE in the morning?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 115,
+      "start_time": "00:12:1.336",
+      "end_time": "00:12:22.295",
+      "duration": "20.959",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GOT a TIP-off, PAULA and MICHAEL are in the RED Room at Browns. Fancy it? Andy would LIKE NOTHING MORE than a big night out with A tabloid's FAVOURITE couple OF THE moment, PAULA YATES AND Michael Hutchins. She's THE ex-WIFE of BAND-Aid LEGEND Bob GELDOF. And Hutchins, as LEAD singer of NXS, is A BONA FIDE rock GOD. But Andy's SMART enough to KNOW there's more to showbiz REPORTING THAN PARTYING."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 116,
+      "start_time": "00:12:22.801",
+      "end_time": "00:12:37.955",
+      "duration": "15.154",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHAT MAY seem frivolous from afar is ACTUALLY A FAST track to THE TOP for the paper's most ambitious hacks. The PERSON ANDY'S TAKING over FROM has JUST GOT A big promotion to editor of the SUNDAY TABLOID The News of THE World. A 28-YEAR-OLD by THE NAME OF PIERS Morgan."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 117,
+      "start_time": "00:12:38.140",
+      "end_time": "00:12:39.018",
+      "duration": "0.878",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Uh-oh."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 118,
+      "start_time": "00:12:39.625",
+      "end_time": "00:12:40.621",
+      "duration": "0.996",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "FAMILIAR, right?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 119,
+      "start_time": "00:12:41.836",
+      "end_time": "00:12:54.357",
+      "duration": "12.521",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY DOESN'T SEE why HE shouldn't follow in his footsteps. COULSON watches Sean wipe WHITE POWDER from his nostrils with THE back of his hand. A YEAR ago, HE MIGHT have STAYED out, chatted UP a model OR TWO, GOT WASTED,"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 120,
+      "start_time": "00:12:54.965",
+      "end_time": "00:13:0.871",
+      "duration": "5.906",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "BUT HIS NEW job as showbiz editor needs a clear head. Andy PUSHES the cocaine back across the table."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 121,
+      "start_time": "00:13:0.871",
+      "end_time": "00:13:1.107",
+      "duration": "0.236",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "you"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 122,
+      "start_time": "00:13:1.613",
+      "end_time": "00:13:13.831",
+      "duration": "12.217",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SORRY, mate. Think I'M GOING TO GET an EARLY night. Get the scoop ON PAULA or YOU'RE fired. AND HE winks, THEN stands up. THE OTHER hacks jeer, but HE WALKS TO THE exit regardless. It's TIME to PUT ambition before fun."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 123,
+      "start_time": "00:13:14.759",
+      "end_time": "00:13:18.927",
+      "duration": "4.168",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I love how not having coke in the strip club IS like, oh, NERD ALERT."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 124,
+      "start_time": "00:13:20.075",
+      "end_time": "00:13:22.100",
+      "duration": "2.025",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Just the ONE line of coke, is it? You square."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 125,
+      "start_time": "00:13:22.117",
+      "end_time": "00:13:23.635",
+      "duration": "1.519",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Why so clean living, Andy?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 126,
+      "start_time": "00:13:25.964",
+      "end_time": "00:13:33.794",
+      "duration": "7.830",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's THE 15th of October, 1994. WHILE ANDY Coulson is making his name at The Sun, REBECCA Brooks is out late for a different reason."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 127,
+      "start_time": "00:13:34.334",
+      "end_time": "00:13:40.612",
+      "duration": "6.278",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SHE checks HER WATCH for the 20th time. It's MIDNIGHT. She MUST HAVE BEEN in this TOILET cubicle for over an hour now."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 128,
+      "start_time": "00:13:40.747",
+      "end_time": "00:13:41.641",
+      "duration": "0.894",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Tommy trouble."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 129,
+      "start_time": "00:13:41.641",
+      "end_time": "00:14:8.388",
+      "duration": "26.747",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "What, so now she's working as a cleaner? IN fact, at THIS point, SHE'S NOW features EDITOR at THE NEWS of THE WORLD. IN 1994, the NEWS OF THE World is based in the SAME offices as another newspaper owned by Rupert Murdoch, the MUCH MORE respectable broadsheet The Sunday Times."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 130,
+      "start_time": "00:14:8.573",
+      "end_time": "00:14:9.788",
+      "duration": "1.215",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "THEY DON'T say bonks there."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 131,
+      "start_time": "00:14:9.805",
+      "end_time": "00:14:11.543",
+      "duration": "1.738",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "They don't. They don't bonk."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 132,
+      "start_time": "00:14:12.033",
+      "end_time": "00:14:15.273",
+      "duration": "3.240",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "They make love TO THE news EVERY Sunday."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 133,
+      "start_time": "00:14:17.062",
+      "end_time": "00:14:33.093",
+      "duration": "16.031",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA'S boss at the News of the World, Piers Morgan, has GOT WIND OF THE fact that the SUNDAY Times is about to serialise an explosive BIOGRAPHY about Prince Charles. He's ALREADY asked NICELY for an early steer on what it says, but the SUNDAY TIMES editor was characteristically polite. Fuck off."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 134,
+      "start_time": "00:14:33.599",
+      "end_time": "00:14:40.687",
+      "duration": "7.088",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Cheers, mate. So PIERS HAS DECIDED TO STEAL it, and Rebecca is ONLY TOO happy to help. That WOULD be THE NATURAL conclusion. Wow."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 135,
+      "start_time": "00:14:33.667",
+      "end_time": "00:14:34.055",
+      "duration": "0.388",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Cheers, mate."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 136,
+      "start_time": "00:14:40.096",
+      "end_time": "00:14:40.585",
+      "duration": "0.489",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Wow."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 137,
+      "start_time": "00:14:41.564",
+      "end_time": "00:14:46.238",
+      "duration": "4.674",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA MIGHT have graduated to A big league paper, but she's STILL DESPERATE to prove herself."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 138,
+      "start_time": "00:14:46.778",
+      "end_time": "00:14:57.545",
+      "duration": "10.766",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Not JUST to A new boss, but to ALL THOSE HARDENED hacks who have been there for years. People LIKE Greg Miskew. He's A NEWS EDITOR with decades of experience, and he clearly resents her."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 139,
+      "start_time": "00:14:58.102",
+      "end_time": "00:15:3.687",
+      "duration": "5.586",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Recently, GREG changed her list of STORY ideas TO TWAT 1, TWAT 2, TWAT 3."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 140,
+      "start_time": "00:15:3.687",
+      "end_time": "00:15:5.425",
+      "duration": "1.738",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "THAT COULD BE A COMPLIMENT of the news of the world."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 141,
+      "start_time": "00:15:5.375",
+      "end_time": "00:15:5.392",
+      "duration": "0.017",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Thank you."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 142,
+      "start_time": "00:15:7.417",
+      "end_time": "00:15:8.969",
+      "duration": "1.553",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "That's somebody taking you under their wing."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 143,
+      "start_time": "00:15:8.969",
+      "end_time": "00:15:12.108",
+      "duration": "3.139",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Well done, Rebecca. Congratulations on the old three twat story."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 144,
+      "start_time": "00:15:12.918",
+      "end_time": "00:15:40.778",
+      "duration": "27.861",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SO HERE she is in A TOILET cubicle by The Printworks. She's LISTENING FOR THE sound of the HUGE printing presses starting to roll. The plan is to RUN in, TAKE A copy OF THE paper, STEAL ALL THE BEST stories from the Prince Charles book and RUN THEM AS A scoop for the news of the world. If she gets caught, she'll BE in big trouble with the Sunday Times editor. It COULD EVEN GO UP to the BIG man himself, RUPERT Murdoch. Rebecca's WEIGHED IT up though. SHE'D RATHER Murdoch noticed her for doing something crazy than didn't notice her at all."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 145,
+      "start_time": "00:15:42.247",
+      "end_time": "00:15:52.203",
+      "duration": "9.956",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "AT LAST, THE PRINTING PRESSES BEGIN to whir. Rebecca steals herself. Then SHE SNEAKS INTO the print room. There ARE a couple OF staff hovering nearby. So she tiptoes up to the machines."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 146,
+      "start_time": "00:15:53.654",
+      "end_time": "00:15:55.342",
+      "duration": "1.688",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oi! What do you think you're doing?"
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 147,
+      "start_time": "00:15:56.033",
+      "end_time": "00:16:5.416",
+      "duration": "9.382",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA freezes. Then she pulls the paper from the presses AND LEGS it up THE nearest staircase. Her CLEANER'S HAT FLIES off. Her RED HAIR FLOWS behind her as she runs."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 148,
+      "start_time": "00:16:9.027",
+      "end_time": "00:16:20.114",
+      "duration": "11.087",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Back at THE office, she throws THE paper on Piers' desk. They LOOK to see what they've got. CHARLES admitting he never loved Diana. DIANA attempting suicide in front of him. It's fantastic stuff."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 149,
+      "start_time": "00:16:20.249",
+      "end_time": "00:16:23.725",
+      "duration": "3.476",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "FANTASTIC in the moral-less world of tabloid hacks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 150,
+      "start_time": "00:16:23.725",
+      "end_time": "00:16:24.434",
+      "duration": "0.709",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Absolutely."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 151,
+      "start_time": "00:16:25.480",
+      "end_time": "00:16:43.115",
+      "duration": "17.634",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "PIERS CLEARS page one. To HELL with the consequences. WELL done, Rebecca. She LOOKS ACROSS at Greg Miskew too. She SWEARS she CAN SEE a SMALL CHINK of respect. She HOPES the OLD guard at the NEWS desk have taken note. She DOESN'T WANT them left in ANY doubt. SHE WILL DO ANYTHING to succeed."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 152,
+      "start_time": "00:16:46.169",
+      "end_time": "00:16:48.768",
+      "duration": "2.599",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Is IT WRONG that I feel like I'm kind of rooting for her?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 153,
+      "start_time": "00:16:48.768",
+      "end_time": "00:16:49.139",
+      "duration": "0.371",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yes."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 154,
+      "start_time": "00:16:49.443",
+      "end_time": "00:16:50.236",
+      "duration": "0.793",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I'M DEAD inside."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 155,
+      "start_time": "00:16:50.843",
+      "end_time": "00:17:6.824",
+      "duration": "15.981",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Six YEARS later, it's MAY 2000. Rebecca STRIDES into the large glass office at the end of a newsroom. She TAKES IN the ENDLESS bouquets of flowers from well-wishers, including PM Tony Blair and VARIOUS celebrities. FINALLY, she's EDITOR of the News of the World."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 156,
+      "start_time": "00:17:7.465",
+      "end_time": "00:17:10.891",
+      "duration": "3.426",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "There's A KNOCK on the door. It's ANDY Coulson, HER new deputy."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 157,
+      "start_time": "00:17:10.840",
+      "end_time": "00:17:11.600",
+      "duration": "0.759",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "The Dream Team."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 158,
+      "start_time": "00:17:12.190",
+      "end_time": "00:17:13.000",
+      "duration": "0.810",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "together at last."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 159,
+      "start_time": "00:17:13.810",
+      "end_time": "00:17:16.021",
+      "duration": "2.211",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHAT'S THE MOOD like out there? Brooks asks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 160,
+      "start_time": "00:17:16.797",
+      "end_time": "00:17:19.936",
+      "duration": "3.139",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Think a PACK OF hyenas waiting to pull apart a fresh carcass."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 161,
+      "start_time": "00:17:20.189",
+      "end_time": "00:17:21.016",
+      "duration": "0.827",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "They sound lovely."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 162,
+      "start_time": "00:17:21.286",
+      "end_time": "00:17:25.876",
+      "duration": "4.590",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "BROOKS GIVES HIM A PLAYFUL push. Thanks for that. She's GLAD Andy's here, though."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 163,
+      "start_time": "00:17:26.399",
+      "end_time": "00:17:29.791",
+      "duration": "3.392",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHILE SHE WON'T MAKE IT obvious, SHE welcomes any support she can get."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 164,
+      "start_time": "00:17:30.871",
+      "end_time": "00:17:37.351",
+      "duration": "6.480",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She KNOWS that THE NEWS of THE World's OLD Guard won't care that she's spent the last two years as deputy editor of Britain's biggest daily, The Sun."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 165,
+      "start_time": "00:17:38.178",
+      "end_time": "00:17:42.920",
+      "duration": "4.742",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She's DONE A DAMN good job too. In THAT TIME, she's become infamous for her love bombing."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 166,
+      "start_time": "00:17:43.527",
+      "end_time": "00:17:46.852",
+      "duration": "3.324",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WINNING OVER politicians AND showbiz stars with her charm and wit."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 167,
+      "start_time": "00:17:47.932",
+      "end_time": "00:17:55.120",
+      "duration": "7.189",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She's EVEN bagged herself a celebrity boyfriend in actor Ross Kemp, who plays HARD man Grant Mitchell in THE UK's biggest soap, EastEnders."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 168,
+      "start_time": "00:17:56.015",
+      "end_time": "00:18:4.587",
+      "duration": "8.572",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "MOST importantly, she's GAINED THE ADMIRATION and respect of Rupert Murdoch. And now, FINALLY, he's putting HER IN charge of his biggest newspaper."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 169,
+      "start_time": "00:18:5.397",
+      "end_time": "00:18:10.139",
+      "duration": "4.742",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "DESPITE ALL that, THE NEWS OF THE world's hacks remain unconvinced she's up to the job."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 170,
+      "start_time": "00:18:10.780",
+      "end_time": "00:18:14.847",
+      "duration": "4.067",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "But WHILE others MAY HAVE underestimated her, ANDY Coulson never has."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 171,
+      "start_time": "00:18:15.674",
+      "end_time": "00:18:18.712",
+      "duration": "3.037",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THEY WORKED WELL together at The Sun, WHERE he was one rung below her."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 172,
+      "start_time": "00:18:19.285",
+      "end_time": "00:18:20.922",
+      "duration": "1.637",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "they've become increasingly close."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 173,
+      "start_time": "00:18:21.462",
+      "end_time": "00:18:26.643",
+      "duration": "5.181",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Too CLOSE IN THE EYES OF many. The GOSSIP IS they're shagging. Uh-OH."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 174,
+      "start_time": "00:18:25.664",
+      "end_time": "00:18:25.850",
+      "duration": "0.186",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "\u304a"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 175,
+      "start_time": "00:18:27.284",
+      "end_time": "00:18:40.953",
+      "duration": "13.669",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA'S RELATIONSHIP with Ross Kemp has been pretty tumultuous. She KNOWS SHE LEANS heavily on Andy at times. But FIRST and foremost, he's a colleague. And THAT'S WHY she's brought him with her from the sun. They MAKE A GREAT team. She NEEDS an ally."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 176,
+      "start_time": "00:18:41.510",
+      "end_time": "00:18:45.340",
+      "duration": "3.831",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "COULSON LOOKS at her. Don't WORRY about that lot. You've GOT this."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 177,
+      "start_time": "00:18:46.184",
+      "end_time": "00:18:46.471",
+      "duration": "0.287",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I know."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 178,
+      "start_time": "00:18:47.551",
+      "end_time": "00:18:50.116",
+      "duration": "2.565",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA TAKES a DEEP breath and picks up the phone."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 179,
+      "start_time": "00:18:50.791",
+      "end_time": "00:18:51.837",
+      "duration": "1.046",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Can you SEND the team in?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 180,
+      "start_time": "00:18:53.035",
+      "end_time": "00:18:53.204",
+      "duration": "0.169",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "you"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 181,
+      "start_time": "00:18:53.086",
+      "end_time": "00:19:14.247",
+      "duration": "21.161",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The paper's NEWS and features executives file in. Rebecca sets out her stall. The NEWS of the WORLD has to move with the times. LESS emphasis on public officials no one cares about. More sex and celebrity gossip. AND SHE WANTS big campaigns, CAUSES THEY can get behind. The paper CAN'T JUST BE cheeky, it MUST BE seen as a force for good."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 182,
+      "start_time": "00:19:15.445",
+      "end_time": "00:19:20.339",
+      "duration": "4.894",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "REBECCA notes SOME OF the staff eyeing each other, sceptical. But SHE HAS an ACE up her sleeve."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 183,
+      "start_time": "00:19:21.419",
+      "end_time": "00:19:24.372",
+      "duration": "2.953",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "A familiar figure knocks on the door. She waves him in."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 184,
+      "start_time": "00:19:24.895",
+      "end_time": "00:19:28.372",
+      "duration": "3.476",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Greg, YOU'RE here. Most OF YOU KNOW Greg Miscue, right? What?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 185,
+      "start_time": "00:19:28.372",
+      "end_time": "00:19:28.979",
+      "duration": "0.608",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "What's going on?"
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 186,
+      "start_time": "00:19:29.148",
+      "end_time": "00:19:35.645",
+      "duration": "6.497",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The ASSEMBLED executives exchanged surprised looks. Rebecca's ONE-time tormentor left THE paper a couple of years ago."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 187,
+      "start_time": "00:19:36.151",
+      "end_time": "00:20:10.745",
+      "duration": "34.594",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "NOW she's brought him home. GREG'S GOING TO HEAD UP our new investigations unit. Rebecca MAY NOT LIKE Greg, but HE is a MASTER of the dark arts, the SHADY tactics often EMPLOYED by tabloid hacks to get the story. Rebecca smiles. The MISCUES of the paper, ALONG with hungry young execs like Coulson, are GOING TO help HER keep the news of THE world at the top of its game. And they're going TO help her keep climbing the corporate ladder. Because anyone who thinks she's going to rest on her laurels now she's in the editor's chair, is wrong. As FAR AS REBECCA'S concerned, THIS is just the beginning."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 188,
+      "start_time": "00:20:16.600",
+      "end_time": "00:22:14.118",
+      "duration": "117.518",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "",
+        "confidence": 0.0
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 189,
+      "start_time": "00:22:21.526",
+      "end_time": "00:22:28.158",
+      "duration": "6.632",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S two months after Rebecca became editor. Glenn Mulcair waits outside the Chelsea AND Westminster Hospital."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 190,
+      "start_time": "00:22:28.765",
+      "end_time": "00:22:45.556",
+      "duration": "16.791",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HE LIGHTS A cigarette, HIS THIRD in a row. GLENN doesn't ENJOY smoking. He's A PART-TIME footballer for NON-league club AFC Wimbledon. CIGARETTES aren't great for his game. But RIGHT now, HE'S DOING HIS DAY job. For that, HE'S a SMOKER. And he's A doctor."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 191,
+      "start_time": "00:22:47.075",
+      "end_time": "00:22:52.019",
+      "duration": "4.944",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "SO WE'RE BACK WITH Glenn, the guy who got raided by the police. I'm guessing he's NOT actually a doctor."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 192,
+      "start_time": "00:22:52.053",
+      "end_time": "00:22:55.563",
+      "duration": "3.510",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "NO, IN fact, he's A PRIVATE investigator. They DO MAKE it seem fun."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 193,
+      "start_time": "00:22:54.432",
+      "end_time": "00:22:54.888",
+      "duration": "0.456",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I do make it"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 194,
+      "start_time": "00:22:56.761",
+      "end_time": "00:23:15.998",
+      "duration": "19.238",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN'S been WITH an agency that does work for the news of the world for the last couple of years. Part of his job involves bringing in stories with a medical angle. When AN ACTRESS is suspected of being pregnant but hasn't ANNOUNCED it yet, for example, or IS HAVING an abortion, or WHEN a showbiz star has BEEN diagnosed with cancer, that's WHAT HE'S trying to confirm today."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 195,
+      "start_time": "00:23:16.150",
+      "end_time": "00:23:17.416",
+      "duration": "1.266",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Okay, NOW it's sounding less fun."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 196,
+      "start_time": "00:23:17.821",
+      "end_time": "00:23:21.972",
+      "duration": "4.151",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "OBVIOUSLY, HOSPITALS AND PRIVATE clinics won't just dish this info out to any Tom or Dick."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 197,
+      "start_time": "00:23:22.293",
+      "end_time": "00:23:22.816",
+      "duration": "0.523",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Or Glenn."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 198,
+      "start_time": "00:23:23.153",
+      "end_time": "00:23:23.693",
+      "duration": "0.540",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "B\u1ed9 gian"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 199,
+      "start_time": "00:23:24.301",
+      "end_time": "00:23:43.758",
+      "duration": "19.457",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "So THE PAPERS GET people like Glenn to use the dark arts. He's ALREADY FOUND out the name of someone who works there. Let's call HIM Dr. Eric Young. So HE'S come prepared, WEARING A fake badge with ERIC'S NAME on it. NOW it's STEP two. GLENN STANDS OUTSIDE the hospital, cigarette in hand. He's WAITING FOR THE receptionist to come OUT for her SMOKING break."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 200,
+      "start_time": "00:23:44.534",
+      "end_time": "00:23:56.060",
+      "duration": "11.526",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ten minutes later, HE SEES HER walk through the doors. He OFFERS HER A light. She puts A CIGARETTE IN her mouth and leans in. And THEN she NOTICES HIS badge. You're NOT Eric Young. We dated for six months."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 201,
+      "start_time": "00:23:57.460",
+      "end_time": "00:23:58.085",
+      "duration": "0.624",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Busted."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 202,
+      "start_time": "00:23:58.237",
+      "end_time": "00:23:59.924",
+      "duration": "1.688",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Not at all. He's quick, huh, Glenn?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 203,
+      "start_time": "00:24:1.696",
+      "end_time": "00:24:5.510",
+      "duration": "3.814",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "NO, I'M NOT THAT Eric. We HAVE the same name, that's all. I'm the new improved model."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 204,
+      "start_time": "00:24:7.096",
+      "end_time": "00:24:11.770",
+      "duration": "4.674",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She SEEMS TO BUY it. She finishes her cigarette and NODS at him as SHE goes back inside."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 205,
+      "start_time": "00:24:12.952",
+      "end_time": "00:24:28.156",
+      "duration": "15.204",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Back at home, GLENN STICKS ON A CD of low-level chatter noise and rings the hospital. The SAME receptionist answers. Hey, DIDN'T we meet earlier? I don't want TO BE A nuisance, BUT MY PAS system's FROZEN and I urgently NEED SOME details on a patient."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 206,
+      "start_time": "00:24:28.882",
+      "end_time": "00:24:30.248",
+      "duration": "1.367",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN GIVES her the details."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 207,
+      "start_time": "00:24:31.025",
+      "end_time": "00:24:34.028",
+      "duration": "3.004",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THEN HE asks for the MEDICAL number and the name of the consultant."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 208,
+      "start_time": "00:24:34.670",
+      "end_time": "00:24:37.133",
+      "duration": "2.464",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I THOUGHT so. Can you stay ON THE LINE a sec?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 209,
+      "start_time": "00:24:37.943",
+      "end_time": "00:24:39.732",
+      "duration": "1.789",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN pretends to call the consultant."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 210,
+      "start_time": "00:24:40.424",
+      "end_time": "00:24:52.574",
+      "duration": "12.150",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "You're JUST GOING INTO theatre, are you? Any chance you can WIRE OVER the patient's RECORDS before you do? Or I can JUST get THEM VERBALLY from THE FRONT desk? I'm ON WITH them now. Okay, yeah, OKAY, I'LL ask. Yeah, thanks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 211,
+      "start_time": "00:24:53.131",
+      "end_time": "00:25:4.454",
+      "duration": "11.323",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THE receptionist CONFIRMS she's HEARD ALL OF that and READS OUT the details. Diagnosis, prognosis, EVERYTHING GLENN needs. Glenn HANGS up and THAT IS what tabloid hacks call a blag."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 212,
+      "start_time": "00:25:3.847",
+      "end_time": "00:25:3.965",
+      "duration": "0.118",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "UP to the top."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 213,
+      "start_time": "00:25:6.108",
+      "end_time": "00:25:14.984",
+      "duration": "8.876",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I KNOW what he's doing is wrong, but he is SO GOOD at it. It's HARD NOT to BE impressed. I'm WORRIED about you. What's ON A CD of background chatter noise?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 214,
+      "start_time": "00:25:14.545",
+      "end_time": "00:25:19.642",
+      "duration": "5.096",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I MEAN THAT'S too much isn't it WHERE do you get that and DOES he HAVE LIKE CHATTER NOISE one chatter noise two"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 215,
+      "start_time": "00:25:19.709",
+      "end_time": "00:25:21.447",
+      "duration": "1.738",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Now that's what I call chatter noise."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 216,
+      "start_time": "00:25:21.110",
+      "end_time": "00:25:22.730",
+      "duration": "1.620",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "DOUBLE CD."
+      },
+      "emotion": "disgust"
+    },
+    {
+      "segment_id": 217,
+      "start_time": "00:25:24.603",
+      "end_time": "00:25:33.209",
+      "duration": "8.606",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Next, GLENN CALLS Greg Miskew, passing ON the news. As always, GREG'S pleased with his work. That's when Glenn sees his chance for another blag."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 218,
+      "start_time": "00:25:33.901",
+      "end_time": "00:25:49.882",
+      "duration": "15.981",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN ENJOYS this work, but it's NOT paying enough. His MISSUS HAS HER EYE on a bigger house, their kids are growing up fast. And GLENN'S football playing is a LABOUR of love rather than a serious career. So, he TAKES the plunge. How ABOUT cutting OUT the AGENCY and taking HIM ON direct?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 219,
+      "start_time": "00:25:50.962",
+      "end_time": "00:26:0.007",
+      "duration": "9.045",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THE PAIR AGREE a deal. GLENN cannot wait to get started. He's GOING to be the best private investigator the NEWS OF THE world has ever had."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 220,
+      "start_time": "00:26:2.740",
+      "end_time": "00:26:16.426",
+      "duration": "13.686",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S two YEARS later, April 2002, AT THE NEWS OF THE World HQ in Wapping. ANDY takes his place next to Rebecca in her office. IT'S THE REGULAR Tuesday morning conference. ANDY'S impressed by what Rebecca's done with the paper."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 221,
+      "start_time": "00:26:17.135",
+      "end_time": "00:26:20.290",
+      "duration": "3.156",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THEY'VE BEEN BEATING their rivals on several Showbiz exclusives."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 222,
+      "start_time": "00:26:20.813",
+      "end_time": "00:26:37.047",
+      "duration": "16.234",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "PLUS, SHE'S established a campaigning agenda. TWO years ago, they went big on the murder of Sarah Payne, AN EIGHT-YEAR-OLD girl who was killed by a paedophile. REBECCA launched a whole campaign to name and shame paedos across the country. IT was controversial, BUT IT put THEM ON THE top of the news agenda."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 223,
+      "start_time": "00:26:37.823",
+      "end_time": "00:27:12.586",
+      "duration": "34.763",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THIS WEEK, THERE'S another story that COULD be as big. A 13-YEAR-old SCHOOLGIRL, MILLIE Dowler, has BEEN MISSING FOR over a week. There's A MASSIVE POLICE hunt to find her. ANDY LOOKS AROUND THE room at the assembled reporters. We NEED TO GET out ahead of the press back on THIS. Meeting over, the department heads file out. REBECCA asks Andy to hang back. HE FEELS A LITTLE awkward. THINGS between THEM ON a personal level have BEEN a BIT complicated lately. They're BOTH MARRIED now, but STILL SLEEPING together on and off. BUT REBECCA IS quick to tell him that this is about work and work alone. She's ON HOLIDAY in a few days' time."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 224,
+      "start_time": "00:27:13.143",
+      "end_time": "00:27:15.539",
+      "duration": "2.396",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "KEEP ME UP TO SPEED ON the Dowler situation while I'm away."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 225,
+      "start_time": "00:27:17.345",
+      "end_time": "00:27:27.858",
+      "duration": "10.513",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY swallows hard. He KNOWS REBECCA'S got her EYE on the editor's job at The Sun. That WOULD LEAVE HER position on the news of THE world vacant. This IS HIS CHANCE TO prove he can bring in the goods."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 226,
+      "start_time": "00:27:28.567",
+      "end_time": "00:27:39.282",
+      "duration": "10.716",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Back ON THE NEWSROOM floor, ANDY BECKONS over Greg Miskew and the other newsroom managers. IF WE COULD GET something before the police and THE NEWS of the World solved this case, that'd really be something."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 227,
+      "start_time": "00:27:43.366",
+      "end_time": "00:27:58.672",
+      "duration": "15.306",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S THREE YEARS later, JUNE 2005. In HIS office, ANDY Coulson bangs the conference table. I KNEW it. This IS gold. Play IT again. One OF Coulson's reporters, Dan Evans, REPLAYS A VOICEMAIL message from Sienna Miller."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 228,
+      "start_time": "00:27:59.347",
+      "end_time": "00:28:1.422",
+      "duration": "2.076",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She's THE it girl movie star of the moment."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 229,
+      "start_time": "00:28:1.945",
+      "end_time": "00:28:3.548",
+      "duration": "1.603",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's a MESSAGE to Daniel Craig."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 230,
+      "start_time": "00:28:4.493",
+      "end_time": "00:28:9.691",
+      "duration": "5.197",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The message isn't that interesting, but the end is. She SIGNS off telling him, I love you."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 231,
+      "start_time": "00:28:10.619",
+      "end_time": "00:28:23.005",
+      "duration": "12.386",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHAT MAKES IT GOLD is that DANIEL CRAIG isn't her boyfriend. JUDE Law is. As HIS STAFF FILE OUT of THE meeting, ANDY pulls Dan Evans back. You KNOW WHAT TO do. Make IT LOOK like that's been couriered to us anonymously."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 232,
+      "start_time": "00:28:25.688",
+      "end_time": "00:28:46.428",
+      "duration": "20.739",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY KNOWS it's ANOTHER MASSIVE exclusive for the News of the World. Rebecca LEFT THE paper in GREAT shape when she TOOK OVER at THE Sun two years ago. But NOW ANDY'S the editor, THE NEWS OF THE World is on fire. It's SHIFTING 3.5 million copies every Sunday. They DECIMATED THE COMPETITION at the annual press awards, bagging Scoop of the Year and Newspaper of the Year."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 233,
+      "start_time": "00:28:47.052",
+      "end_time": "00:28:59.540",
+      "duration": "12.488",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "This was DOWN to an impressive hat-trick of splashes. Football's GOLDEN Balls David Beckham, HOME Secretary David Blunkett's affair with a married woman, and ENGLAND FOOTBALL manager Sven-Goran Eriksson's fling with Faria Alam."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 234,
+      "start_time": "00:28:59.860",
+      "end_time": "00:29:4.113",
+      "duration": "4.253",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "All THAT retro shagging makes me kind of nostalgic for THE early noughties."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 235,
+      "start_time": "00:29:2.577",
+      "end_time": "00:29:10.576",
+      "duration": "7.999",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S a magic for THE early Norses. It REALLY PLACES YOU IN time, doesn't it? Everybody REMEMBERS where they were when Sveng\u00e5rd and Ericsson had a fling with Harry a lamp."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 236,
+      "start_time": "00:29:11.453",
+      "end_time": "00:29:27.788",
+      "duration": "16.335",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY'S SO PROUD of the paper's success, he's HAD A special TROPHY cabinet made. And THIS LATEST coup proves he WAS RIGHT to poach Dan Evans from the Sunday Mirror. ANDY TARGETED him because he'd HEARD ALL ABOUT his special skills at A RELATIVELY NEW addition to the dark arts. PHONE hacking."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 237,
+      "start_time": "00:29:27.923",
+      "end_time": "00:29:34.268",
+      "duration": "6.345",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Here we go. It's AMAZING, actually. We CALL IT special skills. It's REMARKABLE how easy it is."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 238,
+      "start_time": "00:29:34.302",
+      "end_time": "00:29:52.932",
+      "duration": "18.630",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah. SO as MOST of us are aware, if you CALL A mobile phone and the line's engaged, you go through to the voicemail, obviously. And the VOICEMAIL inboxes have their own PIN, which the OWNER can input directly to get to their messages. But WHAT makes it easy to abuse is that most people don't bother to change the PIN that THEIR phone comes with. I mean, I've never done it."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 239,
+      "start_time": "00:29:53.168",
+      "end_time": "00:29:54.299",
+      "duration": "1.131",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I WOULDN'T even know mine was."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 240,
+      "start_time": "00:29:54.012",
+      "end_time": "00:29:57.472",
+      "duration": "3.459",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "EVEN KNOWING this, EVEN though this story broke, I still haven't checked mine."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 241,
+      "start_time": "00:29:57.944",
+      "end_time": "00:29:59.969",
+      "duration": "2.025",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Well, if you have Alistair's mobile number."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 242,
+      "start_time": "00:29:59.024",
+      "end_time": "00:29:59.581",
+      "duration": "0.557",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Is this robot or not?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 243,
+      "start_time": "00:30:0.678",
+      "end_time": "00:30:1.859",
+      "duration": "1.181",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Try this quick tip."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 244,
+      "start_time": "00:30:1.792",
+      "end_time": "00:30:14.532",
+      "duration": "12.741",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHY DID I SAY that? But EVEN IF YOU DO CHANGE your pin, BLAGGERS CAN OFTEN get the code from dodgy phone company employees OR just have it set back to default. SO it's A NO-brainer for them. Yeah. APART from the fact that it's highly unethical."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 245,
+      "start_time": "00:30:11.984",
+      "end_time": "00:30:12.440",
+      "duration": "0.456",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 246,
+      "start_time": "00:30:14.633",
+      "end_time": "00:30:16.895",
+      "duration": "2.261",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Yes, if YOU HAVE morals, that will be a problem."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 247,
+      "start_time": "00:30:18.734",
+      "end_time": "00:30:29.433",
+      "duration": "10.699",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Andy DOESN'T let himself enjoy the victory for long. He NEEDS to SHOW THE team that if they don't perform, they're out. Looking AROUND THE office, HE RESTS his gaze on ROYAL Editor Clive Goodman."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 248,
+      "start_time": "00:30:30.209",
+      "end_time": "00:30:36.453",
+      "duration": "6.244",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "He HASN'T brought in MANY STORIES lately, and APPARENTLY the others call him the eternal flame because he never goes out."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 249,
+      "start_time": "00:30:37.077",
+      "end_time": "00:30:47.371",
+      "duration": "10.294",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY WONDERS whether it's time to have another word, but HE'S ALREADY demoted Clive this year. He decides to GIVE HIM A little more time to pull his socks up. Instead, HE ZONES in on Sean Hoare."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 250,
+      "start_time": "00:30:47.624",
+      "end_time": "00:30:49.582",
+      "duration": "1.957",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "AH, yes, Mr Cocaine for breakfast."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 251,
+      "start_time": "00:30:49.463",
+      "end_time": "00:30:50.560",
+      "duration": "1.097",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "the very same."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 252,
+      "start_time": "00:30:51.472",
+      "end_time": "00:30:54.256",
+      "duration": "2.784",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "He slumped at his desk, looking totally out of it."
+      },
+      "emotion": "disgust"
+    },
+    {
+      "segment_id": 253,
+      "start_time": "00:30:54.863",
+      "end_time": "00:30:55.808",
+      "duration": "0.945",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Andy sighs."
+      },
+      "emotion": "sadness"
+    },
+    {
+      "segment_id": 254,
+      "start_time": "00:30:56.517",
+      "end_time": "00:31:0.550",
+      "duration": "4.033",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "He KNOWS what HE has to do. He CALLS SEAN into his office, closes the door."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 255,
+      "start_time": "00:31:1.175",
+      "end_time": "00:31:4.955",
+      "duration": "3.780",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THEN HE TELLS his old MATE he's sorry, but he's letting him go."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 256,
+      "start_time": "00:31:5.866",
+      "end_time": "00:31:11.823",
+      "duration": "5.957",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SEAN MAY be half cut, but he's still outraged. You can't DO this. How LONG have WE known each other?"
+      },
+      "emotion": "anger"
+    },
+    {
+      "segment_id": 257,
+      "start_time": "00:31:12.835",
+      "end_time": "00:31:18.472",
+      "duration": "5.636",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SORRY mate, it's NOTHING personal, BUT you're a shambles. There's NO ROOM FOR passengers on this team."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 258,
+      "start_time": "00:31:19.214",
+      "end_time": "00:31:33.929",
+      "duration": "14.715",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ANDY FEELS a little guilty as he watches Sean clear his desk. He quickly SHAKES it off. That's WHAT sets HIM APART from ALL THE others who want his job. He can choose efficiency over popularity. He DOESN'T HAVE TO BE liked. He just wants to get results."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 259,
+      "start_time": "00:31:35.228",
+      "end_time": "00:31:41.658",
+      "duration": "6.429",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "ONLY AT THE NEWS of THE world would sacking someone who has cocaine and Jack Daniels for breakfast be considered it like a bold move."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 260,
+      "start_time": "00:31:42.113",
+      "end_time": "00:31:44.628",
+      "duration": "2.514",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Really, Sean? He's like Employee of the Month."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 261,
+      "start_time": "00:31:44.780",
+      "end_time": "00:31:49.403",
+      "duration": "4.624",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "God, he's tough. He SACKED the cocaine for BREAKFAST guy. What's GOING TO HAPPEN to THE rest of us?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 262,
+      "start_time": "00:31:52.222",
+      "end_time": "00:32:50.423",
+      "duration": "58.202",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "",
+        "confidence": 0.0
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 263,
+      "start_time": "00:32:57.342",
+      "end_time": "00:33:2.658",
+      "duration": "5.316",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S FOUR MONTHS later, OCTOBER 2005, AND GLENN Mulcair sits in THE pub."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 264,
+      "start_time": "00:33:3.417",
+      "end_time": "00:33:5.678",
+      "duration": "2.261",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HE KNOCKS BACK A WHISKEY with a Prozac chaser."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 265,
+      "start_time": "00:33:6.623",
+      "end_time": "00:33:12.496",
+      "duration": "5.872",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "DARK circles under his eyes give AWAY THE fact he's barely been sleeping. He's NEVER felt so under pressure."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 266,
+      "start_time": "00:33:13.171",
+      "end_time": "00:33:17.508",
+      "duration": "4.337",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Was ANYONE AT THE NEWS of THE World on a normal diet? What's WRONG WITH A BANANA and some porridge?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 267,
+      "start_time": "00:33:18.183",
+      "end_time": "00:33:37.623",
+      "duration": "19.440",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN looks at the LONG LIST of missed calls on his phone. HE'S constantly BEING asked to do new hacking jobs. Yesterday's requests CAME IN EVERY 10 minutes. On top of that, HIS MAIN HANDLER at the News of the World, Greg Miskew, has MOVED to the GLASGOW office. GLENN'S NEVER FELT more out of the loop. He DOESN'T KNOW WHAT to prioritise, WHO to trust."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 268,
+      "start_time": "00:33:37.842",
+      "end_time": "00:33:38.872",
+      "duration": "1.029",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Could say he's hacked off."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 269,
+      "start_time": "00:33:39.057",
+      "end_time": "00:33:39.732",
+      "duration": "0.675",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "So lame."
+      },
+      "emotion": "disgust"
+    },
+    {
+      "segment_id": 270,
+      "start_time": "00:33:40.255",
+      "end_time": "00:33:40.728",
+      "duration": "0.472",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Teys rim."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 271,
+      "start_time": "00:33:41.352",
+      "end_time": "00:33:59.037",
+      "duration": "17.685",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN was GLAD when Clive Goodman suggested this meeting. He HOPES IT'LL GIVE him some clarity. And WHEN CLIVE arrives, GLENN CAN see he's not the ONLY one feeling tired and harassed. Clive's USUALLY QUITE perky, but NOW HE looks older than his 48 years. It's NO SECRET HE'S BEEN STRUGGLING with Andy Coulson's leadership."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 272,
+      "start_time": "00:33:59.712",
+      "end_time": "00:34:5.551",
+      "duration": "5.839",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "They QUICKLY GET SMALL talk out of the way and get down to business. I NEED MORE ROYAL stories for the column, Glen."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 273,
+      "start_time": "00:34:6.327",
+      "end_time": "00:34:18.764",
+      "duration": "12.437",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "What kind of thing? Christ, anything. Andy's got my balls in a vice and he's squeezing harder by the week. I NEED TO show HIM I've still got the inside track. I THOUGHT you could do some phone surveillance, come straight to me with any findings."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 274,
+      "start_time": "00:34:19.743",
+      "end_time": "00:34:24.350",
+      "duration": "4.607",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "CLIVE EXPLAINS Coulson is particularly interested in the young princes, WILLIAM and Harry."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 275,
+      "start_time": "00:34:25.531",
+      "end_time": "00:34:34.390",
+      "duration": "8.859",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "girlfriends, nights out, health stuff, anything like that. I'LL SET up an account, PAY you direct, you get an extra bit of income, I GET THE exclusives."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 276,
+      "start_time": "00:34:35.386",
+      "end_time": "00:34:40.195",
+      "duration": "4.809",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN MULDER over it INCREASES huge workload, but HIS INCOME too."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 277,
+      "start_time": "00:34:40.921",
+      "end_time": "00:34:44.212",
+      "duration": "3.291",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And BOTH THEIR JOBS are safe as LONG as they keep the stories coming."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 278,
+      "start_time": "00:34:45.072",
+      "end_time": "00:34:49.898",
+      "duration": "4.826",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Plus, GLENN LIKES Clive. It WOULD BE GOOD to HAVE A trusted contact on the NEWS floor again."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 279,
+      "start_time": "00:34:50.658",
+      "end_time": "00:34:52.970",
+      "duration": "2.312",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN HOLDS OUT his hand and they shake on the deal."
+      },
+      "emotion": "fear"
+    },
+    {
+      "segment_id": 280,
+      "start_time": "00:34:53.746",
+      "end_time": "00:34:56.800",
+      "duration": "3.054",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN HOPES this WILL BE A GAME changer for both of them."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 281,
+      "start_time": "00:34:58.403",
+      "end_time": "00:35:0.023",
+      "duration": "1.620",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Don't do it, guys. Stop."
+      },
+      "emotion": "anger"
+    },
+    {
+      "segment_id": 282,
+      "start_time": "00:35:0.023",
+      "end_time": "00:35:4.175",
+      "duration": "4.151",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Stop! Stop now and everything will be fine! It's like it's in slow-mo, isn't it?"
+      },
+      "emotion": "anger"
+    },
+    {
+      "segment_id": 283,
+      "start_time": "00:35:5.947",
+      "end_time": "00:35:18.586",
+      "duration": "12.639",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "IT'S NOT just GLENN AND Clive who are feeling the pressure in autumn 2005. It's WELL PAST 1am. Curtains twitch on a leafy street in Clapham, South London. There's SCREAMING coming from one of the Victorian townhouses."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 284,
+      "start_time": "00:35:19.244",
+      "end_time": "00:35:28.846",
+      "duration": "9.602",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Inside, REBECCA Brooks hurls A glass against the wall. It's LIKE A SCENE FROM EastEnders, but THIS ISN'T Grant and Sharon. This is Ross and Rebecca."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 285,
+      "start_time": "00:35:29.487",
+      "end_time": "00:35:31.394",
+      "duration": "1.907",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And they're NOT ON THE set of a fictional soap."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 286,
+      "start_time": "00:35:32.035",
+      "end_time": "00:35:42.953",
+      "duration": "10.918",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "This IS PRIME South LONDON real estate, with ALL THE trappings you'd expect from a successful couple. LAURA Ashley-style soft furnishings, STATE-of-THE-art kitchen, SUIT OF ARMOUR in the hallway."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 287,
+      "start_time": "00:35:45.350",
+      "end_time": "00:35:46.227",
+      "duration": "0.877",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "HANG on, WHAT a SUIT?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 288,
+      "start_time": "00:35:45.367",
+      "end_time": "00:35:51.982",
+      "duration": "6.615",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "What, a suit of ARMOUR IN THE hallway? Yeah, a GIFT from Rebecca for Ross's 40th birthday. It was MADE to measure."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 289,
+      "start_time": "00:35:51.982",
+      "end_time": "00:35:56.639",
+      "duration": "4.658",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "NOTHING says happy birthday, I love you, like a made-TO-measure suit of armour."
+      },
+      "emotion": "joy"
+    },
+    {
+      "segment_id": 290,
+      "start_time": "00:35:56.555",
+      "end_time": "00:36:9.835",
+      "duration": "13.281",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "You DON'T WANT off the peg armour. You WANT it bespoke. Also, WHAT NIGHT OUT is like suit of ARMOUR night? YOU KNOW HE GETS INTO IT as well. Oh, sorry, Ross has gone to put his armour on. But it TAKES AGES FOR him to GET into it. Just wait, because he'll be sad if you don't see it."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 291,
+      "start_time": "00:36:10.780",
+      "end_time": "00:36:21.226",
+      "duration": "10.446",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "There's NO such romance tonight, though. Rebecca HAS been arguing with husband Ross for what seems like hours. They're BOTH drunk from a party they went to earlier. Their voice is a horse FROM screaming."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 292,
+      "start_time": "00:36:21.850",
+      "end_time": "00:36:32.802",
+      "duration": "10.952",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The POLICE ARE AT THE door. Only then does Rebecca realise this has gone way past the average domestic. SHE freezes, looking at Ross wide-eyed. HE GOES TO answer the door, his lip bleeding."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 293,
+      "start_time": "00:36:33.713",
+      "end_time": "00:36:43.062",
+      "duration": "9.349",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "YOUR NEIGHBORS REPORTED a disturbance. CAN WE COME inside? Rebecca LOOKS aghast as the officers enter the hallway. Just TO clarify, is he wearing the armor?"
+      },
+      "emotion": "disgust"
+    },
+    {
+      "segment_id": 294,
+      "start_time": "00:36:44.463",
+      "end_time": "00:36:48.243",
+      "duration": "3.780",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Yeah, you should HAVE pulled the visor down, idiot. That's THE WHOLE point of HAVING A suit of armour."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 295,
+      "start_time": "00:36:45.475",
+      "end_time": "00:36:45.863",
+      "duration": "0.388",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Just A tap."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 296,
+      "start_time": "00:36:48.884",
+      "end_time": "00:36:53.997",
+      "duration": "5.113",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Before SHE CAN SOBER UP ENOUGH to turn on her famous charm, REBECCA'S BEING arrested for assault."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 297,
+      "start_time": "00:36:59.785",
+      "end_time": "00:37:3.599",
+      "duration": "3.814",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Rebecca paces up AND down in a police cell. She's sobering up."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 298,
+      "start_time": "00:37:4.139",
+      "end_time": "00:37:6.333",
+      "duration": "2.194",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "MORTIFIED doesn't begin to cover it."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 299,
+      "start_time": "00:37:6.839",
+      "end_time": "00:37:20.491",
+      "duration": "13.652",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She KNOWS HER RIVALS WILL LOVE this and THAT ROSS'S ONSCREEN IMAGE will only ADD to the joke. Their PRIVATE LIFE has BEEN no LAUGHING matter for A while though. The pressure OF REBECCA'S JOB hasn't helped. And NOW she WONDERS what Rupert Murdoch is going to say."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 300,
+      "start_time": "00:37:23.866",
+      "end_time": "00:37:33.687",
+      "duration": "9.821",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "At daybreak, THE CELL DOOR opens. An OFFICER TELLS REBECCA she's free to go. Ross isn't pressing charges. The PAPARAZZI are waiting for her OUTSIDE."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 301,
+      "start_time": "00:37:35.763",
+      "end_time": "00:37:39.577",
+      "duration": "3.814",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "SHE TRIES TO front OUT as she WALKS through THE scrum of photographers."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 302,
+      "start_time": "00:37:40.589",
+      "end_time": "00:37:47.457",
+      "duration": "6.868",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "BACK at The Sun, REBECCA GAMELY JOKES with staff that WITH MURDOCH IN town, she JUST WANTED to MAKE sure she'd FOUND the BOSS A good splash."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 303,
+      "start_time": "00:37:48.183",
+      "end_time": "00:37:48.638",
+      "duration": "0.456",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oof."
+      },
+      "emotion": "disgust"
+    },
+    {
+      "segment_id": 304,
+      "start_time": "00:37:49.870",
+      "end_time": "00:37:59.202",
+      "duration": "9.332",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "But AS SHE HIDES AWAY IN HER office, REBECCA'S troubled. She MAY be KEEPING up APPEARANCES ON the NEWS floor, but FOR THE FIRST TIME in her news international career, REBECCA FEELS VULNERABLE."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 305,
+      "start_time": "00:37:59.877",
+      "end_time": "00:38:2.155",
+      "duration": "2.278",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "MAYBE SHE'S NOT as bulletproof as she thought."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 306,
+      "start_time": "00:38:4.484",
+      "end_time": "00:38:9.732",
+      "duration": "5.248",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "LATER that month in Kensington Palace, HELEN Asprey STARES AT THE newspaper in front of her."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 307,
+      "start_time": "00:38:10.323",
+      "end_time": "00:38:14.474",
+      "duration": "4.151",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She's the PERSONAL private SECRETARY to Prince William, AND she's not sure what to do."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 308,
+      "start_time": "00:38:15.183",
+      "end_time": "00:38:23.182",
+      "duration": "7.999",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "She's JUST read a SMALL story in the News of THE World's Blackadder gossip column. IT'S ABOUT PRINCE William's knee. His knee? Yep. Do YOU want TO HEAR A bit?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 309,
+      "start_time": "00:38:23.637",
+      "end_time": "00:38:24.700",
+      "duration": "1.063",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "WELL, not really."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 310,
+      "start_time": "00:38:25.207",
+      "end_time": "00:38:26.388",
+      "duration": "1.181",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I get the sense that I have a choice."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 311,
+      "start_time": "00:38:26.388",
+      "end_time": "00:38:53.320",
+      "duration": "26.933",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Well, I've GOT it here, so I'm going to read it. William pulled a TENDON in his knee after last week's kids' kickabout with PREMIERSHIP Club Charlton Athletic. Now medics have put him on the SICK list. THERE'S more. HE'S SEEN PRINCE Charles' personal DOC and IS NOW HAVING physiotherapy at Sirencester Hospital near his country home, Highgrove It's such a BORING story. You're welcome. HARDLY the KIND of thing to plunge the monarchy into crisis. But HELEN'S confused. It's real INNER circle stuff. Calm down, Helen."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 312,
+      "start_time": "00:38:54.046",
+      "end_time": "00:38:59.378",
+      "duration": "5.332",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Chill out. CHILL OUT, Alan. It's fine. NO ONE KNOWS about it, BAR a few palace insiders."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 313,
+      "start_time": "00:38:54.586",
+      "end_time": "00:38:54.637",
+      "duration": "0.051",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "THANK you."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 314,
+      "start_time": "00:38:59.969",
+      "end_time": "00:39:12.980",
+      "duration": "13.011",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's NOT the FIRST STORY of its kind to appear in the newspaper. THERE HAVE BEEN OTHER bits of tittle-tattle. Again, ALL LOW-level, but ENOUGH TO trouble Helen. She COULD LEAVE it, see IF IT blows over, but THEN SHE WOULDN'T BE DOING her job properly."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 315,
+      "start_time": "00:39:13.537",
+      "end_time": "00:39:20.641",
+      "duration": "7.104",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "However, DEALING WITH IT means doing something she'd really rather not. She'll NEED to ASK Prince William if he's been indiscreet."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 316,
+      "start_time": "00:39:21.080",
+      "end_time": "00:39:21.940",
+      "duration": "0.861",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "About his own neck."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 317,
+      "start_time": "00:39:23.628",
+      "end_time": "00:39:26.345",
+      "duration": "2.717",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "CAN I JUST ask, have you shown anybody your knee?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 318,
+      "start_time": "00:39:26.463",
+      "end_time": "00:39:30.918",
+      "duration": "4.455",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "William, stop slagging your knee off. IT'S bad for the brand."
+      },
+      "emotion": "disgust"
+    },
+    {
+      "segment_id": 319,
+      "start_time": "00:39:31.610",
+      "end_time": "00:39:33.871",
+      "duration": "2.261",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I only told them about the right one, I swear."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 320,
+      "start_time": "00:39:34.462",
+      "end_time": "00:39:34.968",
+      "duration": "0.506",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "William."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 321,
+      "start_time": "00:39:37.415",
+      "end_time": "00:39:41.633",
+      "duration": "4.219",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "LATER, ALONE WITH THE prince, HELEN SEES HER chance. She steals herself."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 322,
+      "start_time": "00:39:42.224",
+      "end_time": "00:39:49.126",
+      "duration": "6.902",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "YOUR HIGHNESS, I'm sorry to HAVE to ASK this, but HAVE YOU spoken TO ANY reporters lately specifically ABOUT YOUR KNEE injury?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 323,
+      "start_time": "00:39:50.138",
+      "end_time": "00:39:50.999",
+      "duration": "0.861",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "William Blinks."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 324,
+      "start_time": "00:39:51.860",
+      "end_time": "00:39:53.463",
+      "duration": "1.603",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "No? Why would I do that?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 325,
+      "start_time": "00:39:54.155",
+      "end_time": "00:39:55.454",
+      "duration": "1.299",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHO DID YOU tell about your knee?"
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 326,
+      "start_time": "00:39:56.230",
+      "end_time": "00:40:5.647",
+      "duration": "9.416",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WILLIAM GIVES HER A very small list of people he mentioned it to. Great small talk. She RUNS A couple OF OTHER leaked stories by him. AGAIN, the CIRCLE OF FRIENDS AND STAFF IN THE KNOW is small."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 327,
+      "start_time": "00:40:6.153",
+      "end_time": "00:40:9.815",
+      "duration": "3.662",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "For ONE story, the ONLY person he told was his brother, Prince Harry."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 328,
+      "start_time": "00:40:10.372",
+      "end_time": "00:40:11.266",
+      "duration": "0.894",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHEN did YOU TELL him?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 329,
+      "start_time": "00:40:11.857",
+      "end_time": "00:40:13.190",
+      "duration": "1.333",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "not sure I think I rang him."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 330,
+      "start_time": "00:40:13.747",
+      "end_time": "00:40:27.010",
+      "duration": "13.264",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "That sets ALARM bells ringing for Helen, but she DOESN'T WANT to ALERT the prince. She CASUALLY thanks him. Helen, should I BE concerned? Not at ALL, Your Highness. Don't GIVE IT ANOTHER thought. Back in her office, HELEN picks up THE phone and rings Scotland Yard."
+      },
+      "emotion": "fear"
+    },
+    {
+      "segment_id": 331,
+      "start_time": "00:40:27.702",
+      "end_time": "00:40:31.398",
+      "duration": "3.696",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I'M calling from KENSINGTON Palace. I think the prince's PHONES are being bugged."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 332,
+      "start_time": "00:40:33.541",
+      "end_time": "00:40:35.498",
+      "duration": "1.957",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "If THAT HAPPENED today, I bet he'd blame Prince Harry."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 333,
+      "start_time": "00:40:35.785",
+      "end_time": "00:40:37.203",
+      "duration": "1.418",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ooh, controversial."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 334,
+      "start_time": "00:40:37.169",
+      "end_time": "00:40:37.186",
+      "duration": "0.017",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Thank you."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 335,
+      "start_time": "00:40:38.873",
+      "end_time": "00:40:48.931",
+      "duration": "10.057",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's NINE MONTHS later, AUGUST 2006, dawn. News of the world's royal reporter, Clive Goodman, is outside HIS home on a street in Putney, southwest London."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 336,
+      "start_time": "00:40:49.640",
+      "end_time": "00:40:55.175",
+      "duration": "5.535",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HE'S STILL IN shock as A POLICE officer finishes reading him his rights, then leads him to a waiting car."
+      },
+      "emotion": "surprise"
+    },
+    {
+      "segment_id": 337,
+      "start_time": "00:40:55.850",
+      "end_time": "00:41:1.958",
+      "duration": "6.109",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "The officer TELLS Clive his HOME and his desk at the News of the World will be SEARCHED while he's questioned at the station."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 338,
+      "start_time": "00:41:2.768",
+      "end_time": "00:41:8.843",
+      "duration": "6.075",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "CLIVE'S wife, still IN HER DRESSING GOWN AND slippers, dashes FROM THE house after him. She ASKS what she can do."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 339,
+      "start_time": "00:41:9.738",
+      "end_time": "00:41:16.775",
+      "duration": "7.037",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "RING THE paper and GET THEM TO PUT YOU through to the LEGAL team. I'M GOING TO NEED A GOOD lawyer. ASHEN faced, SHE RACES back inside."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 340,
+      "start_time": "00:41:17.500",
+      "end_time": "00:41:19.728",
+      "duration": "2.227",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "CLIVE could kick himself FOR letting this happen."
+      },
+      "emotion": "anger"
+    },
+    {
+      "segment_id": 341,
+      "start_time": "00:41:20.268",
+      "end_time": "00:41:24.318",
+      "duration": "4.050",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GLENN WARNED him he was sailing too close to the wind with some of the stories he's run lately."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 342,
+      "start_time": "00:41:25.043",
+      "end_time": "00:41:30.646",
+      "duration": "5.602",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THEY WERE too detailed, like Prince William phoning Harry and jokingly pretending to be his girlfriend, Chelsea Davy."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 343,
+      "start_time": "00:41:31.793",
+      "end_time": "00:41:39.016",
+      "duration": "7.222",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "CLIVE was SO DESPERATE to KEEP COULSON happy, HE kept filing. Everything AND anything Glenn could get. He's OVERPLAYED his hand."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 344,
+      "start_time": "00:41:40.653",
+      "end_time": "00:41:50.660",
+      "duration": "10.007",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "AT THE POLICE station, it BECOMES clear to Clive that this morning's RAID is the result of a long-running investigation. Detectives have BEEN ON HIM AND Glenn for months, gathering evidence."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 345,
+      "start_time": "00:41:51.588",
+      "end_time": "00:42:0.278",
+      "duration": "8.691",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It dawns ON Clive. The NEWS INTERNATIONAL MANAGEMENT ARE desperate to contain this. He's NOT the ONLY ONE WITH SOMETHING TO LOSE. Clive's head is ALL OVER the place."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 346,
+      "start_time": "00:42:4.565",
+      "end_time": "00:42:10.218",
+      "duration": "5.653",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THE OFFICER LEADING the investigation, DCS Keith Surtees, enters and begins his questioning."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 347,
+      "start_time": "00:42:11.095",
+      "end_time": "00:42:13.610",
+      "duration": "2.514",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Before long, HE gets to the killer question."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 348,
+      "start_time": "00:42:14.977",
+      "end_time": "00:42:17.930",
+      "duration": "2.953",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHOSE orders were you acting under or WERE you acting alone?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 349,
+      "start_time": "00:42:18.790",
+      "end_time": "00:42:33.303",
+      "duration": "14.513",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "COULSON HAS BEEN MAKING CLIVE'S LIFE hell for months. He's HAD NO SUPPORT FROM FORMER BOSS Rebecca Brooks. Now, he effectively HAS the POWER to DESTROY them both and THE paper ALONG WITH them. But AT WHAT personal cost to himself?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 350,
+      "start_time": "00:42:34.298",
+      "end_time": "00:42:38.973",
+      "duration": "4.674",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WHATEVER Clive's decision, it's GOING TO have massive repercussions."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 351,
+      "start_time": "00:42:44.170",
+      "end_time": "00:42:55.038",
+      "duration": "10.868",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "THIS IS THE first episode in OUR series, The MURDOCH Phone Hacking. IN THE episode NOTES, YOU'LL FIND SOME LINKS and offers from OUR sponsors. Please support them. BY supporting THEM, you help us offer you this show for free."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 352,
+      "start_time": "00:42:55.038",
+      "end_time": "00:43:0.134",
+      "duration": "5.096",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "ANOTHER WAY to support US is to answer a SHORT survey at wondery.com slash survey."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 353,
+      "start_time": "00:43:0.185",
+      "end_time": "00:43:17.144",
+      "duration": "16.959",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "A quick NOTE ABOUT our dialogue. In MOST cases, we CAN'T KNOW exactly what was said, but ALL OUR dramatisations are based on historical research. If YOU'D LIKE to KNOW MORE ABOUT this STORY, we especially recommend the books Hack Attack by Nick Davies, BEYOND Contempt by Peter Dukes, and The NEWS Machine by Glenn Mulcair and James Hanning."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 354,
+      "start_time": "00:43:17.448",
+      "end_time": "00:43:18.342",
+      "duration": "0.894",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I'M MATT Ford."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 355,
+      "start_time": "00:43:18.342",
+      "end_time": "00:43:30.779",
+      "duration": "12.437",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And I'M ALICE Levine. WENDY Grandeter wrote this episode, ADDITIONAL writing by Alice Levine and Matt Ford. Our sound design is by Rich Evans. Our SENIOR PRODUCER is Russell Finch. OUR executive producers are Stephanie JENS and Marshall LOUIS for Wondery."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 356,
+      "start_time": "00:43:37.867",
+      "end_time": "00:43:40.010",
+      "duration": "2.143",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HEY, GROWNUPS, I'M Mindy Thomas."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 357,
+      "start_time": "00:43:40.010",
+      "end_time": "00:43:56.024",
+      "duration": "16.014",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Bye. Bye. Bye."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 358,
+      "start_time": "00:43:56.024",
+      "end_time": "00:44:7.550",
+      "duration": "11.526",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "We were on A mission to spread THE LATEST wow DISCOVERIES IN SCIENCE and TECHNOLOGY AND innovation. And NOW we get to help kids discover these WOWS right at home."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 359,
+      "start_time": "00:44:7.550",
+      "end_time": "00:44:17.320",
+      "duration": "9.771",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "That's right. From the ultimate high-FLYING air rocket to the LIGHT-UP TERRARIUM, there's something FOR every WOWZER in YOUR world to play AND tinker with."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 360,
+      "start_time": "00:44:17.320",
+      "end_time": "00:44:27.243",
+      "duration": "9.922",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "GROWN-ups, you CAN find Wow in the World STEM toys available now at select WALMART locations or online at walmart.com. Shop the Wow now."
+      },
+      "emotion": null
+    }
+  ]
+}

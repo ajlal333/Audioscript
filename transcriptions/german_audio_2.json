@@ -1,0 +1,457 @@
+{
+  "metadata": {
+    "diarization": {
+      "total_segments": 40,
+      "total_duration": "324.422",
+      "unique_speakers": 2
+    },
+    "transcription": {
+      "total_segments_transcribed": 39,
+      "total_words": 690,
+      "segments_with_text": 39
+    }
+  },
+  "segments": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:6.410",
+      "end_time": "00:00:33.562",
+      "duration": "27.152",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Hallo, MEIN NAME ist Anne Kunze und ich M\u00d6CHTE Sie SEHR herzlich begr\u00fc\u00dfen zum Adventskalender der schlechten Werke AN diesem Montag, den 4. Dezember. Die ARBEITSWOCHE beginnt und heute \u00f6ffnen WIR das T\u00fcrchen zu DER Geschichte eines Beamten, eines treuen Staatsdieners, eines Vorbildes, dem SEINE ganze Arbeit \u00fcber DEN Kopf w\u00e4chst. Liebe URSULA Merz, herzlich willkommen. DU erz\u00e4hlst uns die Geschichte von Bernd Kemmerich. MHM."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:12.215",
+      "end_time": "00:00:12.502",
+      "duration": "0.287",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:34.658",
+      "end_time": "00:00:39.097",
+      "duration": "4.438",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "BERND KEMMERICH, 65 Jahre alt, in dem Moment, wo er"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:39.637",
+      "end_time": "00:00:42.235",
+      "duration": "2.599",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Im Amtsgericht auf der Anklagebank sa\u00df..."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:43.383",
+      "end_time": "00:00:54.638",
+      "duration": "11.256",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "WAR ODER ist Gerichtsvollzieher. Das SIND JA NUN Leute, DIE MAN ganz besonders wenig mag oder f\u00fcrchtet. Das SIND DIE, wenn jemand sagt,"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:55.229",
+      "end_time": "00:01:3.481",
+      "duration": "8.252",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "riesige Schulden nicht bezahlt hat, Pleite gemacht hat. Die kommen und pf\u00e4nden. Die stehen vor der T\u00fcr. Die KLEBEN IHRE Zettelchen drauf. DIE KLEBEN, die gehen durch die Wohnung."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:59.853",
+      "end_time": "00:01:1.658",
+      "duration": "1.806",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Die kleben ihre Zettelchen drauf."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:01:4.072",
+      "end_time": "00:01:11.581",
+      "duration": "7.509",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Und den sogenannten KUCKUCK, den kleben sie auf den FERNSEHER, auf den Teppich, ich glaube auf alles, was man nicht unbedingt braucht."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:01:11.817",
+      "end_time": "00:01:14.990",
+      "duration": "3.172",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Wie hast du ihn DENN vor Gericht erlebt?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:01:14.382",
+      "end_time": "00:01:15.023",
+      "duration": "0.641",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HMM."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 11,
+      "start_time": "00:01:15.952",
+      "end_time": "00:01:18.432",
+      "duration": "2.481",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Er hatte eine eigenartige Angewohnheit..."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 12,
+      "start_time": "00:01:19.462",
+      "end_time": "00:02:12.314",
+      "duration": "52.853",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "",
+        "confidence": 0.0
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 13,
+      "start_time": "00:01:25.553",
+      "end_time": "00:01:25.942",
+      "duration": "0.388",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Sicher."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 14,
+      "start_time": "00:01:29.418",
+      "end_time": "00:01:29.958",
+      "duration": "0.540",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "In den Zust\u00e4nden."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 15,
+      "start_time": "00:01:30.852",
+      "end_time": "00:01:31.291",
+      "duration": "0.439",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Mm-hmm."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 16,
+      "start_time": "00:02:12.348",
+      "end_time": "00:02:24.869",
+      "duration": "12.521",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Also alle haben zu ihm aufgeschaut. Er WAR VIELLEICHT SOWAS, auch f\u00fcr JUNGER Gerichtsvollzieher, derjenige, wo MAN gesagt hat, wenn du es mal geschafft hast, dann bist du so wie der Bernd Kemmerich. Warum WIRD ihm jetzt der Prozess gemacht?"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 17,
+      "start_time": "00:02:14.491",
+      "end_time": "00:02:16.786",
+      "duration": "2.295",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Er war vielleicht sowas f\u00fcr Aufmerksamkeit."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 18,
+      "start_time": "00:02:18.001",
+      "end_time": "00:02:19.823",
+      "duration": "1.823",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Genau, Vorbild."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 19,
+      "start_time": "00:02:21.595",
+      "end_time": "00:02:21.933",
+      "duration": "0.338",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 20,
+      "start_time": "00:02:25.358",
+      "end_time": "00:03:6.972",
+      "duration": "41.614",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ja, also wie gesagt, die ANKLAGE lautet gewerbsm\u00e4\u00dfige Untreue. Was er gemacht hat, er hat IN 107 F\u00e4llen Geldbetr\u00e4ge, jetzt kommt ein kompliziertes Wort, die auf dem Gerichtsvollzieherdienstkonto eingegangen sind. Also auf dem Konto, auf seinem Arbeitskonto kann MAN sagen. Auf dem Konto der Beh\u00f6rde. Also wenn du SCHULDEN HAST und DIE WERDEN EINGETRIEBEN, dann MUSST du die DAHIN ZAHLEN und DIE BEH\u00d6RDE verteilt sie dann an DEINE Gl\u00e4ubiger. Das ist nat\u00fcrlich eine etwas aufwendige b\u00fcrokratische Arbeit und die ist IHM, so besagte er, ABSOLUT \u00fcber den Kopf gewachsen. Aber warum?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 21,
+      "start_time": "00:02:44.900",
+      "end_time": "00:02:45.085",
+      "duration": "0.186",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Takk."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 22,
+      "start_time": "00:02:45.811",
+      "end_time": "00:02:46.486",
+      "duration": "0.675",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "of"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 23,
+      "start_time": "00:02:48.494",
+      "end_time": "00:02:49.000",
+      "duration": "0.506",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Mm-hmm."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 24,
+      "start_time": "00:03:6.972",
+      "end_time": "00:03:12.929",
+      "duration": "5.957",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "WARUM DENN? Er war doch so der Gerichtsvollzieher aller Gerichtsvollzieher. Wie kann IHM das \u00fcber den KOPF wachsen? ER HATTE viele ENDER."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 25,
+      "start_time": "00:03:11.545",
+      "end_time": "00:03:45.194",
+      "duration": "33.649",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ER HATTE viele \u00c4mter, er war hoch besch\u00e4ftigt. Er hat das oft irgendwie, so erz\u00e4hlte er das alles zumindest. Er hat sich oft in DER Nacht hingesetzt. Ah, er hat tags\u00fcber seine Seminare, seine Vortr\u00e4ge gehalten. Und nachts ist er zu SEINER eigentlichen Arbeit gekommen. Eigentlich dann diesen WUST an Zahlungseing\u00e4ngen. Anstatt die jetzt Punkt f\u00fcr PUNKT genau zuzuordnen, hat er sie, wie ihr sagt, ein merkw\u00fcrdiges Verb, einfach erstmal weggebucht UNW\u00dcRDIGERWEISE auf sein eigenes Privatkonto."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 26,
+      "start_time": "00:03:22.075",
+      "end_time": "00:03:25.737",
+      "duration": "3.662",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Er hat tags\u00fcber seine Seminare, seine Vortr\u00e4ge gehalten und nachts"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 27,
+      "start_time": "00:03:26.986",
+      "end_time": "00:03:27.965",
+      "duration": "0.979",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "eigentliche ARBEIT."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 28,
+      "start_time": "00:03:32.183",
+      "end_time": "00:03:32.842",
+      "duration": "0.658",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Yeah. Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 29,
+      "start_time": "00:03:45.194",
+      "end_time": "00:03:49.919",
+      "duration": "4.725",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Er wollte diese ganzen Zahlungen weghaben aus dem Blick. JA, IRGENDWO, die mussten ja weg."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 30,
+      "start_time": "00:03:47.911",
+      "end_time": "00:04:20.227",
+      "duration": "32.316",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ABER ER WOLLTE SCHON AUCH WAS davon haben. Ja, SEHR schwer zu entscheiden. Das FINDE ich jetzt wirklich den Klackpunkt an dieser Geschichte, wo auch der Richter irgendwie so ein bisschen im Zweifel war. ER sagte, er hat es NICHT GEMACHT, UM sich zu bereichern. Er hat es NUR gemacht, UM das Geld erstmal unterzubringen. Tats\u00e4chlich hat er insgesamt 200.000 Euro weggebucht, 120.000 Euro wieder zur\u00fcckgebucht auf das Gerichtsvollzieherdienstkonto."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 31,
+      "start_time": "00:03:50.780",
+      "end_time": "00:03:51.303",
+      "duration": "0.523",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "YEAH."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 32,
+      "start_time": "00:04:19.940",
+      "end_time": "00:04:24.850",
+      "duration": "4.911",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Als er dann die Vorg\u00e4nge tats\u00e4chlich bearbeitet hat. Aber 80.000 EURO fehlen."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 33,
+      "start_time": "00:04:21.560",
+      "end_time": "00:04:21.948",
+      "duration": "0.388",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ja."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 34,
+      "start_time": "00:04:24.850",
+      "end_time": "00:04:33.575",
+      "duration": "8.724",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ja, die sind IRGENDWO BEI IHM geblieben. Die MUSSTE er jetzt wahrscheinlich zur\u00fcckzahlen, oder? Ja, nat\u00fcrlich. Nicht nur das. Er wurde auch verurteilt zu zwei Jahren auf Bew\u00e4hrung."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 35,
+      "start_time": "00:04:28.732",
+      "end_time": "00:04:29.153",
+      "duration": "0.422",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Ja, nat\u00fcrlich."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 36,
+      "start_time": "00:04:34.081",
+      "end_time": "00:04:37.557",
+      "duration": "3.476",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Also es ist eine r\u00e4tselhafte Geschichte geblieben,"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 37,
+      "start_time": "00:04:38.131",
+      "end_time": "00:04:40.983",
+      "duration": "2.852",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ich denke, dass er NICHT die ganze Wahrheit gesagt hat."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 38,
+      "start_time": "00:04:41.827",
+      "end_time": "00:05:1.132",
+      "duration": "19.305",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "VIELLEICHT KANNTE er sie gar nicht, das GIBT es oft. VIELLEICHT ist ihm ALLES \u00fcber DEN Kopf GEWACHSEN, ER HAT weggebucht. Vielleicht hatte er aber auch EIN bisschen DAS Gef\u00fchl daf\u00fcr, DASS ich MICH so f\u00fcr MEINEN Job verausgabe, dass ich nachts da sitze. Habe ich doch ein kleines Recht auf ein bisschen."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 39,
+      "start_time": "00:05:1.351",
+      "end_time": "00:05:13.045",
+      "duration": "11.694",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Mehr als mein GEHALT. Wie es JA in DER kleinen Bonuswollte sich zahlen, wie ER ja in der freien Wirtschaft durchaus \u00fcblich ist, aber unter Gerichtsvollziehen eben nicht. IST ABER meine vorweihnachtliche Spekulation."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 40,
+      "start_time": "00:05:13.788",
+      "end_time": "00:05:20.200",
+      "duration": "6.412",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "VIELEN Dank, Ursula. Ich w\u00fcnsche Ihnen einen GUTEN Start in die Woche UND wir sehen uns morgen WIEDER, WENN wir das n\u00e4chste T\u00fcrchen \u00f6ffnen."
+      },
+      "emotion": "positive"
+    }
+  ]
+}

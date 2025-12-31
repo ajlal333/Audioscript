@@ -1,0 +1,357 @@
+{
+  "metadata": {
+    "diarization": {
+      "total_segments": 31,
+      "total_duration": "156.465",
+      "unique_speakers": 2
+    },
+    "transcription": {
+      "total_segments_transcribed": 31,
+      "total_words": 527,
+      "segments_with_text": 31
+    }
+  },
+  "segments": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:0.031",
+      "end_time": "00:00:0.368",
+      "duration": "0.338",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Psst."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:1.010",
+      "end_time": "00:00:2.208",
+      "duration": "1.198",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Montags schon bei Podimo."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:3.490",
+      "end_time": "00:00:5.718",
+      "duration": "2.228",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "I'm a more text from my body MORE."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:6.376",
+      "end_time": "00:00:10.612",
+      "duration": "4.236",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Das Einzige, WAS man DARAN wirklich erkennt, ist halt ein Birkenstock, den ich gemalt habe. Oder hast du den nicht gesehen?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:11.793",
+      "end_time": "00:00:20.534",
+      "duration": "8.741",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Oh, Julia, du bist so nervig. ES SIEHT TROTZDEM SCH\u00d6N AUS. Ich sehe JA NUR KEINEN Schuh. HALT'S MAUL, Julia. We CAN already order Essen."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:13.565",
+      "end_time": "00:00:14.037",
+      "duration": "0.473",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ES ist trotzdem..."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:16.180",
+      "end_time": "00:00:16.872",
+      "duration": "0.692",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "HALT'S Maul."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:00:21.142",
+      "end_time": "00:00:27.301",
+      "duration": "6.159",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Und dann habe ich sie aber so angeguckt. Oh MEIN Gott, ich hatte das auch mal. Da HABE ich so gesagt, we would like to reserve A Tisch, please."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:00:22.660",
+      "end_time": "00:00:22.745",
+      "duration": "0.084",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "\u041f\u0440\u043e\u0434\u043e\u043b\u0436\u0435\u043d\u0438\u0435 \u0441\u043b\u0435\u0434\u0443\u0435\u0442..."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:00:28.769",
+      "end_time": "00:00:30.760",
+      "duration": "1.991",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Was HALTEN wir von Anabolika?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 11,
+      "start_time": "00:00:32.684",
+      "end_time": "00:00:45.037",
+      "duration": "12.352",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Was? Anabolika. JA, SAFE K\u00d6NNTE absolut ein Name sein. Ist das immer dieselbe Wilde Maus? Gibt es wirklich nur eine Achterbahn, die Wilde Maus hei\u00dft? ODER IST das ein Franchise-Unternehmen? Nat\u00fcrlich IST es."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 12,
+      "start_time": "00:00:34.625",
+      "end_time": "00:00:35.350",
+      "duration": "0.726",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ja."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 13,
+      "start_time": "00:00:37.342",
+      "end_time": "00:00:37.477",
+      "duration": "0.135",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 14,
+      "start_time": "00:00:41.037",
+      "end_time": "00:00:43.687",
+      "duration": "2.649",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Ach, Joey, bist DU bescheuert? Die wilde Maus hei\u00dft? NEIN."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 15,
+      "start_time": "00:00:44.227",
+      "end_time": "00:00:44.969",
+      "duration": "0.742",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Nat\u00fcrlich."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 16,
+      "start_time": "00:00:46.083",
+      "end_time": "00:01:24.929",
+      "duration": "38.846",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Nat\u00fcrlich gibt es TOTAL VIELE. Er hat mich gefragt, wie lautet dein NEUES Wunschkennzeichen f\u00fcr deinen brandneuen Mercedes? JA. Da dachte ich halt, Kot. KOT, JULIA, KOT. Im Endeffekt ist es auch nur eine Ritze. Da hast DU wirklich noch nie EINEN Intimbereich von einer Frau gesehen. Das ist nicht nur eine Ritze. Dann schneiden WIR DAS raus. NEE, DAS BRAUCHEN WIR NICHT RAUSSCHNEIDEN. Das ist so LUSTIG. Oh nee, DAS IST MIR aber peinlich. ICH HABE MEINE Kreditkarteninformationen eingegeben. Oh nein. Ich habe MEINE ADRESSE eingegeben. Ich habe auf Senden geklickt. OH, das tut weh. Hast du \u00dcBERHAUPT auf ein Paket gewartet?"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 17,
+      "start_time": "00:01:6.029",
+      "end_time": "00:01:8.493",
+      "duration": "2.464",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "DAS ist nicht nur eine RITZE. Dann schneiden WIR DAS raus."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 18,
+      "start_time": "00:01:11.935",
+      "end_time": "00:01:12.475",
+      "duration": "0.540",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oh,"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 19,
+      "start_time": "00:01:16.559",
+      "end_time": "00:01:16.812",
+      "duration": "0.253",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "on the beach."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 20,
+      "start_time": "00:01:19.495",
+      "end_time": "00:01:19.934",
+      "duration": "0.439",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oh, my God."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 21,
+      "start_time": "00:01:21.588",
+      "end_time": "00:01:21.672",
+      "duration": "0.084",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "All right."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 22,
+      "start_time": "00:01:22.617",
+      "end_time": "00:01:23.292",
+      "duration": "0.675",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Dann bin ICH ja wieder..."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 23,
+      "start_time": "00:01:28.793",
+      "end_time": "00:01:43.964",
+      "duration": "15.171",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "DU bist so dumm. Ja, und meine Seele ist AUCH ausgetrocknet, WEIL die Alte neben mir mich die ganze Zeit mit ihrem Stinkemaul angehaucht hat. Seitdem WIR DEN PODCAST haben, BIST du IRGENDWIE, ALSO DU bist mein bester Freund geworden. Oh Julia, ICH f\u00fchl genauso."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 24,
+      "start_time": "00:01:46.073",
+      "end_time": "00:02:16.128",
+      "duration": "30.054",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Ja, Leute, ihr habt's richtig gesehen. GANZ GENAU. UNS GIBT ES ab SOFORT IMMER EXKLUSIV UND WERBEFREI MONTAGS schon BEI PODIMO. Und au\u00dferdem ALLE zwei Wochen eine BONUS-Episode auch bei Podimo exklusiv. Also ihr kriegt auch noch extra Content von euch und wir HABEN richtig Bock darauf, DEN zu erstellen. Ja, NICHT von euch. NICHT VON EUCH, VON UNS. ABER LEUTE, WENN ihr KEINEN BOCK auf VER\u00c4NDERUNG HABT, \u00dcBERHAUPT gar KEIN PROBLEM, WEIL IHR BLEIBT ALLES GANZ GENAU WIE GEHABT. JA genau, die Folge, die wir immer am Freitag hochgeladen haben, wird auch jedes Mal, jeden Freitag wieder hochgeladen."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 25,
+      "start_time": "00:01:47.508",
+      "end_time": "00:01:47.643",
+      "duration": "0.135",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Guys."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 26,
+      "start_time": "00:01:53.482",
+      "end_time": "00:01:53.752",
+      "duration": "0.270",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "when also"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 27,
+      "start_time": "00:02:1.092",
+      "end_time": "00:02:1.615",
+      "duration": "0.523",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "auf den zu erschaffen."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 28,
+      "start_time": "00:02:2.881",
+      "end_time": "00:02:4.231",
+      "duration": "1.350",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Nicht von euch, von uns."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 29,
+      "start_time": "00:02:17.208",
+      "end_time": "00:02:39.179",
+      "duration": "21.971",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "IHR k\u00f6nnt nur auf Podimo jetzt schon fr\u00fcher gucken. UND es GIBT AUCH NOCH GANZ VIELE ANDERE EXKLUSIVE FORMATE, die IHR BEI PODIMO H\u00d6REN K\u00d6NNT und auch NOCH andere COOLE Podcasts. Genau. AUSSERDEM gibt es \u00fcber 25.000 H\u00f6rb\u00fccher zu h\u00f6ren mit aktuellen Bestsellern. Also LEUTE, da GIBT es viele Vorteile. SAGEN WIR ES MAL so. UND ihr K\u00d6NNT UNSERE FOLGEN AUCH DOWNLOADEN UND offline h\u00f6ren. Auch ganz cool. IHR FINDET alle WEITEREN Infos in der Beschreibung. Auch den Link direkt zu Podimo. Guckt es euch mal an. Wir w\u00fcrden uns freuen."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 30,
+      "start_time": "00:02:30.742",
+      "end_time": "00:02:31.467",
+      "duration": "0.726",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Sagen wir ES mal so."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 31,
+      "start_time": "00:02:34.235",
+      "end_time": "00:02:34.454",
+      "duration": "0.219",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    }
+  ]
+}

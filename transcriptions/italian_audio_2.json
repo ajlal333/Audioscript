@@ -1,0 +1,643 @@
+{
+  "metadata": {
+    "diarization": {
+      "total_segments": 57,
+      "total_duration": "366.019",
+      "unique_speakers": 2
+    },
+    "transcription": {
+      "total_segments_transcribed": 57,
+      "total_words": 750,
+      "segments_with_text": 57
+    }
+  },
+  "segments": [
+    {
+      "segment_id": 1,
+      "start_time": "00:00:0.908",
+      "end_time": "00:00:2.917",
+      "duration": "2.008",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Vietnam del Nord"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 2,
+      "start_time": "00:00:4.115",
+      "end_time": "00:00:6.258",
+      "duration": "2.143",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Dalla se\u00f1ora misma."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 3,
+      "start_time": "00:00:7.338",
+      "end_time": "00:00:16.417",
+      "duration": "9.079",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Qui NON ABBIAMO salatini scaduti Ma PARLIAMO gi\u00e0 96 anni Quanto COSTA? Gi\u00f9 DALLA mia madre"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 4,
+      "start_time": "00:00:13.295",
+      "end_time": "00:00:13.632",
+      "duration": "0.337",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "me"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 5,
+      "start_time": "00:00:16.957",
+      "end_time": "00:00:27.976",
+      "duration": "11.019",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "E fai la pericena, \u00e8 pieno di bella gente, non fare il deficiente, manchi solo tu."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 6,
+      "start_time": "00:00:28.955",
+      "end_time": "00:01:13.994",
+      "duration": "45.039",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Buongiorno, BUONGIORNO, SIGNOR AMICO. Io sono la signora Bimbe, l'aspettavo per la festa in maschera, che \u00e8 andato matted\u00ec, c'era matted\u00ec grassa, ma ci potevi vedere quanti vip che c'erano a Seregne, c'ERANO TUTTI I calciatori del Sere, Gn\u00e8. Che bello. S\u00ec, \u00e8 venuto anche Ugo Lotto. Ugo Lotto, l'attaccante Ugo Lotto. UGO LOTTO \u00e8 QUELLO DELLA Roma. NO, no, quello l\u00ec, domenica. MA QUELLO L\u00cc c'\u00e8 la mia et\u00e0, merca, c'ha 65 anni, no, Volotti, ma \u00e8 stato un campione, QUESTO c'HA 40 anni, Volotti gioca ancora PERCH\u00c9 ha la media di 3 gol all'anno, poi C'ERANO TUTTI I TIFOSI del Serena."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 7,
+      "start_time": "00:00:31.064",
+      "end_time": "00:00:31.368",
+      "duration": "0.304",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Thank you."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 8,
+      "start_time": "00:01:1.743",
+      "end_time": "00:01:2.620",
+      "duration": "0.877",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "No, what UP?"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 9,
+      "start_time": "00:01:9.995",
+      "end_time": "00:01:10.535",
+      "duration": "0.540",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "an ass."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 10,
+      "start_time": "00:01:15.057",
+      "end_time": "00:01:36.252",
+      "duration": "21.195",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Guarda CHE calciatore comunque qua della Brianzo, sono forti, ne? Io VADO SEMPRE allo stadio, ne? Non vado IN tribuna, eh? Vado in curva a fare i cori. IO FACCIO patte del CLUB Vengeremos-Seregne. Sono INCARICATO DI LANCIARE le bombe carta AGLI avversari."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 11,
+      "start_time": "00:01:23.579",
+      "end_time": "00:01:24.389",
+      "duration": "0.810",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Party quality."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 12,
+      "start_time": "00:01:37.889",
+      "end_time": "00:02:24.397",
+      "duration": "46.508",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "eh dai abbiamo fatto a botto sono preso una coltellata nella chiappa no ho 18 PUNTI su gluteo non si sono chiusi bene non riesco pi\u00f9 a sedermi per vedere la televisione o le televerand ma i punti me li ha messi guarda domenica te L'HO DETTO CAZZO VERAMENTE t'HO CHIAMATO dal pronto soccorso ME LI HA MESSI il DOTTOR Malderrama il DOTTOR MALDERRAMA \u00e8 venuto a lavorare all'ospedale di Seregna perch\u00e9 NEL suo paese L'hanno radiato, ne. Al 25 l'altro giorno la CESARE Moramici ha detto che in Italia non ci abbiamo gli ospedali e i politici pensano di fare la guerra del Putin e dei casi. E poi IO MI DEVO fare mettere i punti dal dottor Valderrama."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 13,
+      "start_time": "00:01:51.102",
+      "end_time": "00:01:52.064",
+      "duration": "0.962",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I'M sure it worked."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 14,
+      "start_time": "00:01:59.995",
+      "end_time": "00:02:0.417",
+      "duration": "0.422",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "\u0421\u0430\u043c\u0430!"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 15,
+      "start_time": "00:02:1.143",
+      "end_time": "00:02:1.649",
+      "duration": "0.506",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "He's gonna be."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 16,
+      "start_time": "00:02:3.488",
+      "end_time": "00:02:3.691",
+      "duration": "0.203",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Gracias."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 17,
+      "start_time": "00:02:4.214",
+      "end_time": "00:02:4.703",
+      "duration": "0.489",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "you've got a"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 18,
+      "start_time": "00:02:8.129",
+      "end_time": "00:02:9.968",
+      "duration": "1.839",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "ni a ti y que"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 19,
+      "start_time": "00:02:16.145",
+      "end_time": "00:02:16.364",
+      "duration": "0.219",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 20,
+      "start_time": "00:02:25.004",
+      "end_time": "00:02:51.582",
+      "duration": "26.578",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Scusa, COMUNQUE vediamo noi, non TI paghiamo scusate per la parentesi del Val del Rama. Stasera a Seregne faccio la PERICENA A Gurmetti. Gurmetti, uno VIENE UNO chef a cucin Lo chef si chiama... Due, due ne ha? Stellato. Due stelle. SAMUEL Mallorca. A due STELLE DELLA GUIDA DEI Lonchi."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 21,
+      "start_time": "00:02:30.539",
+      "end_time": "00:02:30.775",
+      "duration": "0.236",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "That's"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 22,
+      "start_time": "00:02:33.661",
+      "end_time": "00:02:34.420",
+      "duration": "0.759",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "LA producena"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 23,
+      "start_time": "00:02:41.542",
+      "end_time": "00:02:42.335",
+      "duration": "0.793",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "\u9019\u6b21\u611f\u89ba"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 24,
+      "start_time": "00:02:44.815",
+      "end_time": "00:02:48.173",
+      "duration": "3.358",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "2 stelle Samuel Maiore"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 25,
+      "start_time": "00:02:49.169",
+      "end_time": "00:02:49.709",
+      "duration": "0.540",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I wish."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 26,
+      "start_time": "00:02:52.645",
+      "end_time": "00:03:7.563",
+      "duration": "14.917",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "cucina TUTTE sotto ma siccome IO non mi fido di Samuel Mallorca sto preparando gli ossi e buchi e il coniglio con i funghi"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 27,
+      "start_time": "00:03:10.145",
+      "end_time": "00:03:13.520",
+      "duration": "3.375",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Yes, that makes me..."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 28,
+      "start_time": "00:03:14.195",
+      "end_time": "00:03:24.978",
+      "duration": "10.783",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Dici Roberto SONO indeciso perch\u00e9 NON HO ANCORA DECISO Se i conigli fallo con la CUCUMA"
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 29,
+      "start_time": "00:03:14.296",
+      "end_time": "00:03:18.177",
+      "duration": "3.881",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Diga, Humberto, hein?"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 30,
+      "start_time": "00:03:25.501",
+      "end_time": "00:03:55.049",
+      "duration": "29.548",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "MI porto la Simeone per\u00f2 ho VISTO della Simeone durante il giorno la tempesta di messaggi l'altro giorno mi stava facendo vedere una cosa sul telefono cazzo arrivava UN MESSAGGIO ogni 20 seconda \u00e8 una casualit\u00e0 sar\u00e0 una casualit\u00e0 MA \u00e8 \u00e8 cazzo. Comunque, se viene, Rubetti, le presento lo chef Samuel Mallorca. Perch\u00e9 LO chef mi ha detto che se durante la festa trova da ficcare, gli FA LO SCONTO."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 31,
+      "start_time": "00:03:39.541",
+      "end_time": "00:03:39.828",
+      "duration": "0.287",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 32,
+      "start_time": "00:03:48.417",
+      "end_time": "00:03:49.177",
+      "duration": "0.759",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I get A kid."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 33,
+      "start_time": "00:03:55.758",
+      "end_time": "00:04:28.529",
+      "duration": "32.771",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Mi RACCOMANDO, Rupert, si ATTENDE A MIO figlio, QUELLO \u00c8 UN deficiente, quello si assembla al computer, ma la vita non \u00e8 dietro lo schermo, cretino di un somaro, tutta COPPA Mia, tutta coppa mia domenica, che \u00e8 il mio primo computer a mio figlio. L'ho compratto quando abitava qui da me a Serenia. Era un bottatile comeback. Quando ENTRAVA la DI VJ, me lo ricordo..."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 34,
+      "start_time": "00:04:0.652",
+      "end_time": "00:04:0.770",
+      "duration": "0.118",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 35,
+      "start_time": "00:04:4.111",
+      "end_time": "00:04:4.988",
+      "duration": "0.877",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "I'm GETTING there."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 36,
+      "start_time": "00:04:6.760",
+      "end_time": "00:04:6.811",
+      "duration": "0.051",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 37,
+      "start_time": "00:04:19.619",
+      "end_time": "00:04:20.463",
+      "duration": "0.844",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "It's a day, I'm yeah."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 38,
+      "start_time": "00:04:24.513",
+      "end_time": "00:04:25.053",
+      "duration": "0.540",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "One."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 39,
+      "start_time": "00:04:30.267",
+      "end_time": "00:04:43.615",
+      "duration": "13.348",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Quando entrava a radio DJ lo prendevano tutti per il culo, perch\u00e9 \u00e8 importante CHE ce l'avevano solo i ragionieri e dicevano, minchia \u00e8 arrivato quel matto del mico col computer."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 40,
+      "start_time": "00:04:44.223",
+      "end_time": "00:04:47.783",
+      "duration": "3.561",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Mi sembra ieri, casa, sono passato 30 anni."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 41,
+      "start_time": "00:04:48.458",
+      "end_time": "00:05:8.253",
+      "duration": "19.794",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Roberto, mi HANNO detto che sta per noleggiare UN macchinone elettrico molto pudente, che si APRONO LE BOTTIERE DALL'ALTO COME a Goldfinger, COME AL RITORNO al futuro. Lei s\u00ec che ce l'ha fatta, Roberto. Lei s\u00ec che il Goldfinger ce l'ha fatta."
+      },
+      "emotion": "negative"
+    },
+    {
+      "segment_id": 42,
+      "start_time": "00:04:54.348",
+      "end_time": "00:04:54.382",
+      "duration": "0.034",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Bye."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 43,
+      "start_time": "00:05:0.811",
+      "end_time": "00:05:1.199",
+      "duration": "0.388",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "\u304a\u3064\u304b\u3057\u3055"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 44,
+      "start_time": "00:05:9.147",
+      "end_time": "00:05:10.143",
+      "duration": "0.996",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Ha HA HA!"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 45,
+      "start_time": "00:05:11.257",
+      "end_time": "00:05:34.342",
+      "duration": "23.085",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Buongiorno pollo, la CURCUMA, il POLLO LI HO presi. Brava, BRAVA, hai fatto bene, MANDA LA SUA L\u00cc i funghi!"
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 46,
+      "start_time": "00:05:15.037",
+      "end_time": "00:05:15.661",
+      "duration": "0.624",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Festa."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 47,
+      "start_time": "00:05:16.235",
+      "end_time": "00:05:16.420",
+      "duration": "0.186",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "And I'll"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 48,
+      "start_time": "00:05:27.220",
+      "end_time": "00:05:28.537",
+      "duration": "1.316",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "No, if we were to lie."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 49,
+      "start_time": "00:05:30.460",
+      "end_time": "00:05:31.152",
+      "duration": "0.692",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Allez, vous."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 50,
+      "start_time": "00:05:34.966",
+      "end_time": "00:05:35.067",
+      "duration": "0.101",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Bye."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 51,
+      "start_time": "00:05:36.417",
+      "end_time": "00:05:39.117",
+      "duration": "2.700",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "DALLA se\u00f1ora, give my breath"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 52,
+      "start_time": "00:05:39.657",
+      "end_time": "00:05:48.517",
+      "duration": "8.859",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "QUI NON abbiamo solo due scabuti Ma farmi gi\u00e0 non ho 26 anni Ci vediamo via qua"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 53,
+      "start_time": "00:05:45.580",
+      "end_time": "00:05:45.968",
+      "duration": "0.388",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "Oh, MY God."
+      },
+      "emotion": "positive"
+    },
+    {
+      "segment_id": 54,
+      "start_time": "00:05:50.508",
+      "end_time": "00:06:0.329",
+      "duration": "9.821",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "E' pieno di bella gente, non fare il deficit, MANCHI solo tu."
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 55,
+      "start_time": "00:05:52.229",
+      "end_time": "00:05:52.955",
+      "duration": "0.726",
+      "speaker": "SPEAKER_01",
+      "transcription": {
+        "text": "\u5c0d"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 56,
+      "start_time": "00:06:1.021",
+      "end_time": "00:06:4.312",
+      "duration": "3.291",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Come on!"
+      },
+      "emotion": null
+    },
+    {
+      "segment_id": 57,
+      "start_time": "00:06:5.206",
+      "end_time": "00:06:5.797",
+      "duration": "0.591",
+      "speaker": "SPEAKER_00",
+      "transcription": {
+        "text": "Chao, Ben."
+      },
+      "emotion": null
+    }
+  ]
+}
